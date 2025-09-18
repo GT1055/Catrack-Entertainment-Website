@@ -1,0 +1,74 @@
+/*
+Theme Name: FtagEmentor - Child
+Template: ftagementor
+Version: 1.0.0
+Text Domain: ftagementor
+*/
+
+/*---------------------------------
+    write your css from here
+------------------------------------*/
+/* Add your CSS code here.
+
+For example:
+.example {
+    color: red;
+}
+
+For brushing up on your CSS knowledge, check out http://www.w3schools.com/css/css_syntax.asp
+
+End of comment */ 
+
+.hentry .post-title {
+    font-size: 26px;
+    display: none;
+}
+.entry-content {
+    margin: 0;
+}
+.page-wrapper {
+    padding: 0;
+}
+.contact-area .comment-form label, .contact-area .comment-form label input{
+  color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+}
+.footer-single.widget h5 {   
+    float: left;
+  margin-top: 10px;
+
+  }
+.subscribe-form {
+    max-width: 450px;
+  margin: 0 270px;
+    margin-top: 10px;
+}
+.subscribe-form form input, .subscribe-form input[type="submit"] {height: 40px;}
+img.ftage_dft_logo {
+    width: 130px;
+}
+.is-sticky img.ftage_stc_logo {
+    display: block;
+    width: 130px;
+}
+#back-to-top{bottom: 130px!important;}
+#back-to-top:hover {
+    bottom: 110px!important;
+}
+.slider-social li:first-child::after{display:none}
+.footer-inks{padding:0 10px;}
+#fc_frame, #fc_frame.fc-widget-normal{bottom: 50px!important;}
+ @media ( max-width: 991px ) {
+	img.ftage_mbl_logo {
+    display: block;
+    width: 130px;
+	}
+	.footer-top-section {
+    padding-bottom: 0px!important;
+	}
+	.subscribe-form {
+    display: inline-block;
+    margin: 0;
+	}
+}

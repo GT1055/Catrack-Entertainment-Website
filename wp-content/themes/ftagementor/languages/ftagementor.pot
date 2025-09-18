@@ -1,0 +1,1366 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: FtagEmentor\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-02-20 05:34+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.3.1; wp-5.3.2"
+
+#: inc/footer/copyright.php:32
+msgid " All Rights Reserved."
+msgstr ""
+
+#: inc/global-functions.php:32
+msgid " Details"
+msgstr ""
+
+#: template-parts/content-search.php:48 template-parts/content.php:110
+#: template-parts/content-single.php:131
+msgid "% Comments"
+msgstr ""
+
+#: inc/comment-form.php:42 inc/comment-form.php:105
+#, php-format
+msgid "%1$s at %2$s"
+msgstr ""
+
+#. used between list items, there is a space after the comma
+#: inc/template-tags.php:50 inc/template-tags.php:56
+msgid ", "
+msgstr ""
+
+#: functions.php:361 inc/metabox/metabox.php:11
+msgid "--- Select ---"
+msgstr ""
+
+#: inc/footer/default.php:83
+msgid ". All Rights Reserved."
+msgstr ""
+
+#: template-parts/content-search.php:48 template-parts/content.php:110
+#: template-parts/content-single.php:131
+msgid "1 Comment"
+msgstr ""
+
+#: inc/metabox-expand.php:154
+msgid "100"
+msgstr ""
+
+#: inc/metabox-expand.php:155
+msgid "200"
+msgstr ""
+
+#: inc/metabox-expand.php:156
+msgid "300"
+msgstr ""
+
+#: inc/metabox-expand.php:157
+msgid "400"
+msgstr ""
+
+#: 404.php:25
+msgid "404"
+msgstr ""
+
+#: inc/metabox-expand.php:158
+msgid "500"
+msgstr ""
+
+#: inc/metabox-expand.php:159
+msgid "600"
+msgstr ""
+
+#: inc/metabox-expand.php:160
+msgid "700"
+msgstr ""
+
+#: inc/metabox-expand.php:161
+msgid "800"
+msgstr ""
+
+#: inc/metabox-expand.php:162
+msgid "900"
+msgstr ""
+
+#: inc/metabox/metabox.php:701
+msgid "Add Another Description"
+msgstr ""
+
+#: inc/metabox/metabox.php:660
+msgid "Add Another Icon"
+msgstr ""
+
+#: inc/metabox-expand.php:465
+msgid "Add or Upload File"
+msgstr ""
+
+#: inc/metabox/metabox.php:698
+msgid "Add Second Description"
+msgstr ""
+
+#: inc/metabox/metabox.php:657
+msgid "Add Second Icon"
+msgstr ""
+
+#: inc/widgets/widget-register.php:19 inc/widgets/widget-register.php:37
+#: inc/widgets/widget-register.php:57 inc/widgets/widget-register.php:89
+#: inc/widgets/widget-register.php:117
+msgid "Add widgets here."
+msgstr ""
+
+#: inc/demo-import.php:16
+msgid "After you import this demo, you will have setup all content."
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:212
+#, php-format
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr ""
+
+#: inc/page-header/breadcrumb.php:191 inc/page-header/breadcrumb.php:195
+#: inc/page-header/breadcrumb.php:199 inc/page-header/breadcrumb.php:206
+#: inc/page-header/breadcrumb.php:210 inc/page-header/breadcrumb.php:215
+msgid "Archives"
+msgstr ""
+
+#: inc/metabox/metabox.php:54
+msgid "Audio URL"
+msgstr ""
+
+#: inc/page-header/breadcrumb.php:226
+msgid "Author: "
+msgstr ""
+
+#: inc/metabox/metabox.php:146
+msgid "Background"
+msgstr ""
+
+#: inc/metabox-expand.php:423
+msgid "Background Attachment"
+msgstr ""
+
+#: inc/metabox-expand.php:387
+msgid "Background Color"
+msgstr ""
+
+#: inc/metabox-expand.php:447
+msgid "Background Image"
+msgstr ""
+
+#: inc/metabox-expand.php:435
+msgid "Background Position"
+msgstr ""
+
+#: inc/metabox-expand.php:399
+msgid "Background Repeat"
+msgstr ""
+
+#: inc/metabox-expand.php:411
+msgid "Background Size"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:202
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm-plugin/required-plugins.php:192
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm-plugin/required-plugins.php:197
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Name of the template
+msgid "Blank Template"
+msgstr ""
+
+#: inc/global-functions.php:18
+msgid "Blog"
+msgstr ""
+
+#. Name of the template
+msgid "Both Sidebar"
+msgstr ""
+
+#. Name of the template
+msgid "Both Sidebar Full"
+msgstr ""
+
+#: inc/metabox-expand.php:532 inc/metabox-expand.php:596
+msgid "Bottom"
+msgstr ""
+
+#: inc/metabox/metabox.php:134
+msgid "Boxed"
+msgstr ""
+
+#: inc/metabox/metabox.php:402
+msgid "Breadcrumb Separator"
+msgstr ""
+
+#: inc/metabox/metabox.php:381
+msgid "Breadcrumbs Enable"
+msgstr ""
+
+#: inc/metabox/metabox.php:391
+msgid "Breadcrumbs Mobile Devices Enable"
+msgstr ""
+
+#: inc/metabox/metabox.php:408
+msgid "Breadcrumbs Typography"
+msgstr ""
+
+#: template-parts/content-search.php:36
+msgid "By:"
+msgstr ""
+
+#: inc/metabox-expand.php:140
+msgid "Capitalize"
+msgstr ""
+
+#: inc/metabox/metabox.php:420
+msgid "Center"
+msgstr ""
+
+#: inc/metabox-expand.php:359
+msgid "Center Bottom"
+msgstr ""
+
+#: inc/metabox-expand.php:358
+msgid "Center Center"
+msgstr ""
+
+#: inc/metabox-expand.php:357
+msgid "Center Top"
+msgstr ""
+
+#: inc/metabox/metabox.php:196
+msgid "Choose the header layout."
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:74
+msgid "CMB2"
+msgstr ""
+
+#: inc/metabox-expand.php:659
+msgid "Color"
+msgstr ""
+
+#: comments.php:61
+msgid "Comments are closed."
+msgstr ""
+
+#: template-parts/content-search.php:48 template-parts/content.php:110
+#: template-parts/content-single.php:131
+msgid "Comments off"
+msgstr ""
+
+#: comments.php:35
+#, php-format
+msgctxt "comments title"
+msgid "One Comment on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s Comments on &ldquo;%2$s&rdquo;"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm-plugin/required-plugins.php:89
+msgid "Contact Form 7"
+msgstr ""
+
+#: inc/metabox-expand.php:318
+msgid "Contain"
+msgstr ""
+
+#: inc/metabox/metabox.php:414
+msgid "Content Alignment"
+msgstr ""
+
+#: inc/metabox/metabox.php:141
+msgid "Content Padding"
+msgstr ""
+
+#: inc/metabox/metabox.php:463
+msgid "Controls the background of the page title area."
+msgstr ""
+
+#: inc/metabox/metabox.php:469
+msgid "Controls the background overlay of the page title area."
+msgstr ""
+
+#: inc/metabox/metabox.php:415
+msgid ""
+"Controls the content alignment of the page title. if the default is chosen "
+"the theme options will work."
+msgstr ""
+
+#: inc/metabox/metabox.php:457
+msgid ""
+"Controls the height of the page title area on mobile device. Enter value "
+"excluding any valid CSS unit, ex: 80"
+msgstr ""
+
+#: inc/metabox/metabox.php:451
+msgid ""
+"Controls the height of the page title area. Enter value excluding any valid "
+"CSS unit, ex: 100"
+msgstr ""
+
+#: inc/metabox/metabox.php:409
+msgid "Controls the typography settings of the page breadcrumbs."
+msgstr ""
+
+#: inc/metabox/metabox.php:372
+msgid "Controls the typography settings of the page subtitle."
+msgstr ""
+
+#: inc/metabox/metabox.php:338
+msgid "Controls the typography settings of the page title."
+msgstr ""
+
+#: inc/footer/copyright.php:32 inc/footer/default.php:83
+msgid "Copyright"
+msgstr ""
+
+#: inc/metabox-expand.php:317
+msgid "Cover"
+msgstr ""
+
+#: inc/metabox/metabox.php:186 inc/metabox/metabox.php:499
+msgid "Custom"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:104
+msgid "Custom Icons for Elementor"
+msgstr ""
+
+#: inc/metabox/metabox.php:284
+msgid "Custom Logo"
+msgstr ""
+
+#: inc/metabox/metabox.php:294
+msgid "Custom Mobile Logo"
+msgstr ""
+
+#: inc/metabox/metabox.php:289
+msgid "Custom Sticky Logo"
+msgstr ""
+
+#: inc/metabox/metabox.php:357
+msgid "Custom Sub Title"
+msgstr ""
+
+#: inc/metabox/metabox.php:327
+msgid "Custom Title"
+msgstr ""
+
+#: inc/metabox/metabox.php:133 inc/metabox/metabox.php:162
+#: inc/metabox/metabox.php:174 inc/metabox/metabox.php:185
+#: inc/metabox/metabox.php:418 inc/metabox/metabox.php:431
+#: inc/metabox/metabox.php:442 inc/metabox/metabox.php:487
+#: inc/metabox/metabox.php:498
+msgid "Default"
+msgstr ""
+
+#: inc/metabox/metabox.php:700
+msgid "Description {Client Name}"
+msgstr ""
+
+#: inc/metabox/metabox.php:648
+msgid "Designation"
+msgstr ""
+
+#. %s: Name of current post
+#: template-parts/content-page.php:31 inc/template-tags.php:72
+#, php-format
+msgid "Edit %s"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:94
+msgid "Elementor"
+msgstr ""
+
+#: inc/metabox/metabox.php:251
+msgid "Enable full width of the header."
+msgstr ""
+
+#: inc/metabox/metabox.php:170
+msgid "Enable Header"
+msgstr ""
+
+#: inc/metabox/metabox.php:484
+msgid ""
+"Enable or disable footer. if the default is chosen the theme options will "
+"work."
+msgstr ""
+
+#: inc/metabox/metabox.php:171
+msgid ""
+"Enable or disable header. if the default is chosen the theme options will "
+"work."
+msgstr ""
+
+#: inc/metabox/metabox.php:382
+msgid "Enable or Disable the breadcrumbs."
+msgstr ""
+
+#: inc/metabox/metabox.php:348
+msgid "Enable or Disable the page subtitle."
+msgstr ""
+
+#: inc/metabox/metabox.php:308
+msgid "Enable or Disable the page title area."
+msgstr ""
+
+#: inc/metabox/metabox.php:318
+msgid "Enable or Disable the page title."
+msgstr ""
+
+#: inc/metabox/metabox.php:392
+msgid "Enable or disable to display breadcrumb on mobile devices."
+msgstr ""
+
+#: inc/metabox/metabox.php:159
+msgid ""
+"Enable or disable top bar. if the default is chosen the theme options will "
+"work."
+msgstr ""
+
+#: inc/metabox/metabox.php:428
+msgid ""
+"Enable to have the page title area display at 100% width according to the "
+"window size. Turn off to follow site width."
+msgstr ""
+
+#: inc/metabox/metabox.php:672
+msgid "Enter Link"
+msgstr ""
+
+#: inc/page-header/breadcrumb.php:241
+msgid "Error 404"
+msgstr ""
+
+#: page-maintenance.php:33
+msgid "example.com is undergoing scheduled maintenance."
+msgstr ""
+
+#: inc/metabox-expand.php:336
+msgid "Fixed"
+msgstr ""
+
+#: inc/metabox/metabox.php:538
+msgid "Fixed Footer"
+msgstr ""
+
+#: inc/metabox-expand.php:273
+msgid "Font Color"
+msgstr ""
+
+#: inc/metabox-expand.php:203
+msgid "Font Family"
+msgstr ""
+
+#: inc/metabox-expand.php:213
+msgid "Font Size"
+msgstr ""
+
+#: inc/metabox-expand.php:263
+msgid "Font style"
+msgstr ""
+
+#: inc/metabox-expand.php:253
+msgid "Font Weight"
+msgstr ""
+
+#: inc/metabox/metabox.php:479 inc/metabox/metabox.php:483
+msgid "Footer"
+msgstr ""
+
+#: inc/metabox/metabox.php:494
+msgid "Footer Type"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:62
+msgid "Ftage Core"
+msgstr ""
+
+#: inc/metabox/metabox.php:530
+msgid "Ftage Footer Options"
+msgstr ""
+
+#: inc/metabox/metabox.php:553
+msgid "Ftage Header Options"
+msgstr ""
+
+#. Name of the theme
+msgid "FtagEmentor"
+msgstr ""
+
+#: inc/metabox/metabox.php:444
+msgid "Full Height"
+msgstr ""
+
+#. Name of the template
+#: inc/metabox/metabox.php:93 inc/metabox/metabox.php:135
+msgid "Full Width"
+msgstr ""
+
+#: inc/metabox/metabox.php:68
+msgid "Gallery Slider"
+msgstr ""
+
+#: 404.php:50
+msgid "Go back to Home Page"
+msgstr ""
+
+#: inc/metabox/metabox.php:443
+msgid "Half Height"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:79
+msgid "HashBar"
+msgstr ""
+
+#. Author of the theme
+msgid "HasTech"
+msgstr ""
+
+#: inc/metabox/metabox.php:154
+msgid "Header"
+msgstr ""
+
+#: inc/metabox/metabox.php:265
+msgid "Header Custom Width"
+msgstr ""
+
+#: inc/metabox/metabox.php:250
+msgid "Header Full Width"
+msgstr ""
+
+#: inc/metabox/metabox.php:195
+msgid "Header Layout"
+msgstr ""
+
+#: inc/metabox/metabox.php:561
+msgid "Header Sticky"
+msgstr ""
+
+#: inc/metabox/metabox.php:271
+msgid "Header Transparent"
+msgstr ""
+
+#: inc/metabox/metabox.php:181
+msgid "Header Type"
+msgstr ""
+
+#: inc/page-header/breadcrumb.php:30
+msgid "Home"
+msgstr ""
+
+#. URI of the theme
+msgid "http://demo.wphash.com/ftagem/"
+msgstr ""
+
+#. Author URI of the theme
+msgid "http://hastech.company/"
+msgstr ""
+
+#: inc/metabox/metabox.php:603 inc/metabox/metabox.php:611
+msgid "Icon"
+msgstr ""
+
+#: inc/metabox/metabox.php:625
+msgid "Icon Image"
+msgstr ""
+
+#: inc/metabox/metabox.php:328
+msgid "If this field is empty, then default page/post title will be showed"
+msgstr ""
+
+#: inc/metabox/metabox.php:539
+msgid "If yes, this footer will be fixed"
+msgstr ""
+
+#: inc/metabox/metabox.php:562
+msgid "If yes, this header will be sticky"
+msgstr ""
+
+#: inc/metabox/metabox.php:573
+msgid "If yes, to make the header area transparent"
+msgstr ""
+
+#: inc/metabox/metabox.php:604
+msgid "Image"
+msgstr ""
+
+#: inc/metabox-expand.php:305 inc/metabox-expand.php:319
+#: inc/metabox-expand.php:338
+msgid "Inherit"
+msgstr ""
+
+#: inc/metabox-expand.php:142
+msgid "inherit"
+msgstr ""
+
+#: inc/metabox-expand.php:304 inc/metabox-expand.php:320
+#: inc/metabox-expand.php:339
+msgid "Initial"
+msgstr ""
+
+#: inc/metabox/metabox.php:722
+msgid "Insert Description"
+msgstr ""
+
+#: inc/metabox/metabox.php:667
+msgid "insert Icon"
+msgstr ""
+
+#: inc/metabox/metabox.php:708
+msgid "insert Icon Name"
+msgstr ""
+
+#: inc/metabox/metabox.php:612
+msgid "Insert Icon Name Here"
+msgstr ""
+
+#: inc/metabox/metabox.php:673
+msgid "insert link here"
+msgstr ""
+
+#: inc/metabox/metabox.php:715
+msgid "Insert Title"
+msgstr ""
+
+#: inc/metabox/metabox.php:649
+msgid "insert title here"
+msgstr ""
+
+#: inc/metabox/metabox.php:689
+msgid "insert video link. ex-www.youtube.com/watch?v=TLnmb07WQ-s"
+msgstr ""
+
+#: inc/metabox/metabox.php:55
+msgid "Insert your Audio file URL"
+msgstr ""
+
+#: inc/metabox/metabox.php:62
+msgid "Insert your Cite"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:144
+msgid "Install Plugins"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:143
+msgid "Install Required Plugins"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:145
+#, php-format
+msgid "Installing Plugin: %s"
+msgstr ""
+
+#: template-parts/content-none.php:27
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: inc/metabox-expand.php:176
+msgid "Italic"
+msgstr ""
+
+#: inc/metabox/metabox.php:128
+msgid "Layout Width"
+msgstr ""
+
+#: comments.php:92
+msgid "Leave a Comment"
+msgstr ""
+
+#. %s: post title
+#: inc/template-tags.php:65
+#, php-format
+msgid "Leave a Comment<span class=\"screen-reader-text\"> on %s</span>"
+msgstr ""
+
+#: inc/metabox-expand.php:543 inc/metabox-expand.php:607
+#: inc/metabox/metabox.php:419
+msgid "Left"
+msgstr ""
+
+#: inc/metabox-expand.php:356
+msgid "Left Bottom"
+msgstr ""
+
+#: inc/metabox-expand.php:355
+msgid "Left Center"
+msgstr ""
+
+#: inc/metabox/metabox.php:94 inc/widgets/widget-register.php:33
+msgid "Left Sidebar"
+msgstr ""
+
+#. Name of the template
+msgid "Left sidebar"
+msgstr ""
+
+#: inc/metabox-expand.php:354
+msgid "Left Top"
+msgstr ""
+
+#: inc/metabox-expand.php:233
+msgid "Letter Spacing"
+msgstr ""
+
+#: inc/metabox-expand.php:223
+msgid "Line Height"
+msgstr ""
+
+#: inc/metabox-expand.php:337
+msgid "Local"
+msgstr ""
+
+#: inc/header/header-top-bar.php:72 inc/header/header-top-bar.php:143
+msgid "Lorem ipsum dolor sit amet"
+msgstr ""
+
+#: inc/metabox-expand.php:138
+msgid "lowercase"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:109
+msgid "Mailchimp For WP"
+msgstr ""
+
+#: page-maintenance.php:32
+msgid "Maintenance mode active"
+msgstr ""
+
+#. Description of the theme
+msgid "Movie Production &amp; Film Studio WordPress Theme"
+msgstr ""
+
+#: single-ftagem_portfolio.php:57
+msgid "NAME: "
+msgstr ""
+
+#: inc/comment-nav.php:11
+msgid "Newer Comments"
+msgstr ""
+
+#: template-parts/content-single.php:194
+msgid "next post"
+msgstr ""
+
+#: inc/metabox/metabox.php:164 inc/metabox/metabox.php:176
+#: inc/metabox/metabox.php:255 inc/metabox/metabox.php:275
+#: inc/metabox/metabox.php:312 inc/metabox/metabox.php:322
+#: inc/metabox/metabox.php:352 inc/metabox/metabox.php:386
+#: inc/metabox/metabox.php:396 inc/metabox/metabox.php:433
+#: inc/metabox/metabox.php:489 inc/metabox/metabox.php:543
+#: inc/metabox/metabox.php:566 inc/metabox/metabox.php:577
+msgid "No"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:210
+#, php-format
+msgid "No action taken. Plugin %1$s was already active."
+msgstr ""
+
+#: template-parts/content-search.php:48 template-parts/content.php:110
+#: template-parts/content-single.php:131
+msgid "No Comments"
+msgstr ""
+
+#: inc/metabox-expand.php:303
+msgid "No-Repeat"
+msgstr ""
+
+#: inc/metabox-expand.php:141
+msgid "none"
+msgstr ""
+
+#: inc/metabox-expand.php:175
+msgid "Normal"
+msgstr ""
+
+#: 404.php:21
+msgid "Not Found"
+msgstr ""
+
+#: template-parts/content-none.php:12
+msgid "Nothing Found"
+msgstr ""
+
+#: inc/comment-nav.php:6
+msgid "Older Comments"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:114
+msgid "One Click Demo"
+msgstr ""
+
+#: functions.php:67
+msgid "One Page Menu"
+msgstr ""
+
+#. If there are characters in your language that are not supported by Poppins, translate this to 'off'. Do not translate into your own language.
+#: functions.php:142
+msgctxt "Orbitron font: on or off"
+msgid "on"
+msgstr ""
+
+#: inc/metabox/metabox.php:229
+msgid ""
+"Override the primary menu by selecting one of these. if nothing is selected "
+"primary menu will work."
+msgstr ""
+
+#: template-parts/content-search.php:71 template-parts/content-page.php:20
+#: template-parts/content.php:126 template-parts/content-single.php:158
+#: inc/metabox/metabox.php:125 inc/page-header/breadcrumb.php:231
+msgid "Page"
+msgstr ""
+
+#: 404.php:31
+msgid "PAGE NOT FOUND"
+msgstr ""
+
+#: inc/metabox/metabox.php:104
+msgid "Page Options"
+msgstr ""
+
+#: template-parts/content-search.php:67 template-parts/content-page.php:16
+#: template-parts/content.php:124 template-parts/content-single.php:154
+msgid "Pages:"
+msgstr ""
+
+#: inc/page-header/single-post-title.php:134 inc/page-header/page-title.php:196
+msgctxt "placeholder"
+msgid "Search"
+msgstr ""
+
+#: searchform.php:14
+msgctxt "placeholder"
+msgid "Search Here"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:213
+msgid "Please contact the administrator of this site for help."
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:208
+msgid "Plugin activated successfully."
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:211
+#, php-format
+msgid ""
+"Plugin not activated. A higher version of %s is needed for this theme. "
+"Please update the plugin."
+msgstr ""
+
+#: functions.php:70
+msgid "Popup Menu"
+msgstr ""
+
+#: inc/metabox/metabox.php:688
+msgid "Popup Video"
+msgstr ""
+
+#: inc/metabox/metabox.php:683
+msgid "Portfolio Metaboxes"
+msgstr ""
+
+#: inc/template-tags.php:33
+#, php-format
+msgctxt "post author"
+msgid "by %s"
+msgstr ""
+
+#: inc/template-tags.php:28
+#, php-format
+msgctxt "post date"
+msgid "Posted on %s"
+msgstr ""
+
+#: inc/metabox/metabox.php:31
+msgid "Post Format Additional Fields"
+msgstr ""
+
+#: inc/metabox/metabox.php:79
+msgid "Post Settings"
+msgstr ""
+
+#: inc/template-tags.php:52
+#, php-format
+msgid "Posted in %1$s"
+msgstr ""
+
+#: template-parts/content-single.php:189
+msgid "prev post"
+msgstr ""
+
+#: functions.php:66
+msgid "Primary"
+msgstr ""
+
+#: inc/metabox/metabox.php:721
+msgid "Project Description"
+msgstr ""
+
+#: inc/metabox/metabox.php:714
+msgid "Project Description Title"
+msgstr ""
+
+#: inc/metabox/metabox.php:707
+msgid "Project Icon"
+msgstr ""
+
+#: single-ftagem_portfolio.php:56
+msgid "PROJECT INFO"
+msgstr ""
+
+#: inc/metabox/metabox.php:61
+msgid "Quote Cite"
+msgstr ""
+
+#: inc/global-functions.php:56
+msgid "Read More"
+msgstr ""
+
+#: template-parts/content-none.php:18
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:84
+msgid "Redux Framework"
+msgstr ""
+
+#: inc/metabox/metabox.php:702
+msgid "Remove Description"
+msgstr ""
+
+#: inc/metabox/metabox.php:661
+msgid "Remove Icon"
+msgstr ""
+
+#: inc/metabox-expand.php:482
+msgid "Remove Image"
+msgstr ""
+
+#: inc/metabox-expand.php:300
+msgid "Repeat"
+msgstr ""
+
+#: inc/metabox-expand.php:301
+msgid "Repeat-X"
+msgstr ""
+
+#: inc/metabox-expand.php:302
+msgid "Repeat-Y"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:207
+msgid "Return to Required Plugins Installer"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:68
+msgid "Revolution Slider"
+msgstr ""
+
+#: inc/metabox-expand.php:521 inc/metabox-expand.php:585
+#: inc/metabox/metabox.php:421
+msgid "Right"
+msgstr ""
+
+#: inc/metabox-expand.php:362
+msgid "Right Bottom"
+msgstr ""
+
+#: inc/metabox-expand.php:361
+msgid "Right Center"
+msgstr ""
+
+#: inc/metabox/metabox.php:95 inc/widgets/widget-register.php:15
+msgid "Right Sidebar"
+msgstr ""
+
+#. Name of the template
+msgid "Right sidebar"
+msgstr ""
+
+#: inc/metabox-expand.php:360
+msgid "Right Top"
+msgstr ""
+
+#. If there are characters in your language that are not supported by Open Sans, translate this to 'off'. Do not translate into your own language.
+#: functions.php:137
+msgctxt "Roboto font: on or off"
+msgid "on"
+msgstr ""
+
+#: inc/metabox-expand.php:335
+msgid "Scroll"
+msgstr ""
+
+#: inc/page-header/breadcrumb.php:236
+msgid "Search results for: "
+msgstr ""
+
+#: inc/metabox-expand.php:137 inc/metabox-expand.php:153
+#: inc/metabox-expand.php:174 inc/metabox-expand.php:299
+#: inc/metabox-expand.php:316 inc/metabox-expand.php:334
+#: inc/metabox-expand.php:353
+msgid "Select"
+msgstr ""
+
+#: inc/metabox/metabox.php:505
+msgid "Select Footer Style"
+msgstr ""
+
+#: inc/metabox/metabox.php:495
+msgid ""
+"Select footer type, if the default is chosen the existing design will work, "
+"or choose the custom option to get headers from footer post type."
+msgstr ""
+
+#: inc/metabox/metabox.php:239
+msgid "Select Header Style"
+msgstr ""
+
+#: inc/metabox/metabox.php:182
+msgid ""
+"Select header type, if the default is chosen the existing options below will "
+"work, or choose the custom option to get headers from header post type."
+msgstr ""
+
+#: inc/metabox/metabox.php:599
+msgid "Select Icon  Or Image for Service"
+msgstr ""
+
+#: inc/metabox/metabox.php:92
+msgid "Select Layout"
+msgstr ""
+
+#: inc/metabox/metabox.php:228
+msgid "Select Menu"
+msgstr ""
+
+#: inc/metabox/metabox.php:87
+msgid "Select Page Layout"
+msgstr ""
+
+#: inc/metabox/metabox.php:506
+msgid "Select the footer template/style that you made in the footer post type."
+msgstr ""
+
+#: inc/metabox/metabox.php:240
+msgid "Select the header template/style that you made in the header post type."
+msgstr ""
+
+#: inc/metabox/metabox.php:129
+msgid ""
+"Select the site layout. if the default is chosen the theme options will work."
+msgstr ""
+
+#: inc/metabox/metabox.php:591
+msgid "Service Option"
+msgstr ""
+
+#: inc/widgets/widget-register.php:53
+msgid "Services Sidebar"
+msgstr ""
+
+#: inc/metabox/metabox.php:403
+msgid "Set the breadcrumb separator here."
+msgstr ""
+
+#: inc/metabox/metabox.php:358
+msgid "Set the custom sub title of the page."
+msgstr ""
+
+#: template-parts/content-single.php:172
+msgid "Share:"
+msgstr ""
+
+#: inc/metabox/metabox.php:598
+msgid "Slect Icon Type"
+msgstr ""
+
+#: inc/metabox/metabox.php:666
+msgid "Social Icon"
+msgstr ""
+
+#: inc/metabox/metabox.php:659
+msgid "Social Icon {#}"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:146
+msgid "Something went wrong with the plugin API."
+msgstr ""
+
+#: page-maintenance.php:34
+msgid "Sorry for the inconvenience."
+msgstr ""
+
+#: template-parts/content-none.php:21
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:187
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to activate the %1$s "
+"plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to activate the %1$s "
+"plugins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm-plugin/required-plugins.php:157
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to install the %1$s "
+"plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to install the %1$s "
+"plugins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm-plugin/required-plugins.php:172
+#, php-format
+msgid ""
+"Sorry, but you do not have the correct permissions to update the %1$s plugin."
+msgid_plural ""
+"Sorry, but you do not have the correct permissions to update the %1$s "
+"plugins."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/metabox/metabox.php:347
+msgid "Sub Title Enable"
+msgstr ""
+
+#: inc/metabox/metabox.php:371
+msgid "Sub Title Typography"
+msgstr ""
+
+#: comments.php:88
+msgid "Submit Comment"
+msgstr ""
+
+#: inc/template-tags.php:58
+#, php-format
+msgid "Tagged %1$s"
+msgstr ""
+
+#. Name of the template
+msgid "Team  Single Page"
+msgstr ""
+
+#: inc/metabox/metabox.php:643
+msgid "team Option"
+msgstr ""
+
+#: inc/metabox-expand.php:243
+msgid "Text Transform"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:162
+#, php-format
+msgid ""
+"The following plugin needs to be updated to its latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgid_plural ""
+"The following plugins need to be updated to their latest version to ensure "
+"maximum compatibility with this theme: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm-plugin/required-plugins.php:209
+msgid "The following plugin was activated successfully:"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:182
+#, php-format
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm-plugin/required-plugins.php:177
+#, php-format
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: 404.php:37
+msgid "The page you are looking for does not exist or has been moved."
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:167
+#, php-format
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm-plugin/required-plugins.php:152
+#, php-format
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/tgm-plugin/required-plugins.php:147
+#, php-format
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/metabox/metabox.php:317
+msgid "Title Enable"
+msgstr ""
+
+#: inc/metabox/metabox.php:337
+msgid "Title Typography"
+msgstr ""
+
+#: inc/metabox/metabox.php:303
+msgid "Title Wrapper"
+msgstr ""
+
+#: inc/metabox/metabox.php:462
+msgid "Title Wrapper Background"
+msgstr ""
+
+#: inc/metabox/metabox.php:307
+msgid "Title Wrapper Enable"
+msgstr ""
+
+#: inc/metabox/metabox.php:427
+msgid "Title Wrapper Full Width"
+msgstr ""
+
+#: inc/metabox/metabox.php:439
+msgid "Title Wrapper Height"
+msgstr ""
+
+#: inc/metabox/metabox.php:468
+msgid "Title Wrapper Overlay"
+msgstr ""
+
+#: inc/metabox/metabox.php:450
+msgid "Title Wrapper Padding"
+msgstr ""
+
+#: inc/metabox/metabox.php:456
+msgid "Title Wrapper Padding On Phone"
+msgstr ""
+
+#: inc/metabox-expand.php:510 inc/metabox-expand.php:574
+msgid "Top"
+msgstr ""
+
+#: inc/metabox/metabox.php:158
+msgid "Top Bar"
+msgstr ""
+
+#: functions.php:68
+msgid "Top Bar Left menu"
+msgstr ""
+
+#: functions.php:69
+msgid "Top Bar Right menu"
+msgstr ""
+
+#: inc/metabox/metabox.php:572
+msgid "Transparent Header"
+msgstr ""
+
+#: comments.php:90
+msgid "Type your comments"
+msgstr ""
+
+#: inc/metabox-expand.php:321 inc/metabox-expand.php:340
+msgid "Unset"
+msgstr ""
+
+#: inc/metabox/metabox.php:626
+msgid "Upload Icon Image Here"
+msgstr ""
+
+#: inc/metabox/metabox.php:44 inc/metabox/metabox.php:49
+msgid "Upload Video"
+msgstr ""
+
+#: inc/metabox-expand.php:139
+msgid "UPPERCASE"
+msgstr ""
+
+#: inc/metabox/metabox.php:45
+msgid "Use this option when the video does not come from URL"
+msgstr ""
+
+#: inc/metabox/metabox.php:39
+msgid "Video URL"
+msgstr ""
+
+#: inc/widgets/widget-register.php:113
+msgid "WooCommerce Sidebar"
+msgstr ""
+
+#: inc/tgm-plugin/required-plugins.php:99
+msgid "WP Film Studio"
+msgstr ""
+
+#: inc/metabox/metabox.php:163 inc/metabox/metabox.php:175
+#: inc/metabox/metabox.php:254 inc/metabox/metabox.php:274
+#: inc/metabox/metabox.php:311 inc/metabox/metabox.php:321
+#: inc/metabox/metabox.php:351 inc/metabox/metabox.php:385
+#: inc/metabox/metabox.php:395 inc/metabox/metabox.php:432
+#: inc/metabox/metabox.php:488 inc/metabox/metabox.php:542
+#: inc/metabox/metabox.php:565 inc/metabox/metabox.php:576
+msgid "Yes"
+msgstr ""
+
+#: inc/comment-form.php:33 inc/comment-form.php:96
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: comments.php:78
+msgid "Your Email *"
+msgstr ""
+
+#: comments.php:75
+msgid "Your Name *"
+msgstr ""
+
+#: comments.php:81
+msgid "Your Website"
+msgstr ""

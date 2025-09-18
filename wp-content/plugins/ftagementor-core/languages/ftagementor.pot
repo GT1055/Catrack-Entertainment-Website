@@ -1,0 +1,2901 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Ftage Core\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2020-07-16 06:24+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.4.0; wp-5.4.2"
+
+#: include/elementor/ftagementor_addons_gallery.php:122
+#: include/elementor/ftagementor_addons_gallery.php:141
+#: include/elementor/ftagementor_addons_gallery.php:159
+#: include/elementor/ftagementor_addons_services.php:197
+#: include/elementor/ftagementor_latest_blog.php:307
+#: include/elementor/ftagementor_portfolio_addons.php:108
+#: include/elementor/ftagementor_portfolio_addons.php:124
+#: include/elementor/ftagementor_portfolio_addons.php:139
+msgid "1"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:123
+#: include/elementor/ftagementor_addons_gallery.php:142
+#: include/elementor/ftagementor_addons_gallery.php:160
+#: include/elementor/ftagementor_addons_services.php:198
+#: include/elementor/ftagementor_latest_blog.php:308
+#: include/elementor/ftagementor_portfolio_addons.php:109
+#: include/elementor/ftagementor_portfolio_addons.php:125
+#: include/elementor/ftagementor_portfolio_addons.php:140
+msgid "2"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:84
+msgid "2004"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:82
+msgid "26th <span>Aug</span>"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:124
+#: include/elementor/ftagementor_addons_gallery.php:143
+#: include/elementor/ftagementor_addons_gallery.php:161
+#: include/elementor/ftagementor_addons_services.php:199
+#: include/elementor/ftagementor_latest_blog.php:309
+#: include/elementor/ftagementor_portfolio_addons.php:110
+#: include/elementor/ftagementor_portfolio_addons.php:126
+#: include/elementor/ftagementor_portfolio_addons.php:141
+msgid "3"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:125
+#: include/elementor/ftagementor_addons_gallery.php:144
+#: include/elementor/ftagementor_addons_gallery.php:162
+#: include/elementor/ftagementor_addons_services.php:200
+#: include/elementor/ftagementor_latest_blog.php:310
+#: include/elementor/ftagementor_portfolio_addons.php:111
+#: include/elementor/ftagementor_portfolio_addons.php:127
+#: include/elementor/ftagementor_portfolio_addons.php:142
+msgid "4"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:130
+msgid "45.00"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:126
+#: include/elementor/ftagementor_addons_services.php:201
+#: include/elementor/ftagementor_latest_blog.php:311
+#: include/elementor/ftagementor_portfolio_addons.php:112
+msgid "5"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:127
+#: include/elementor/ftagementor_addons_services.php:202
+#: include/elementor/ftagementor_latest_blog.php:312
+#: include/elementor/ftagementor_portfolio_addons.php:113
+msgid "6"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:92
+msgid "8.5/10"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:51
+msgid "[contact-form-7 id=\"5\" title=\"Contact form 1\"]"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:75
+msgid "About BG image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:125
+#: include/elementor/ftagementor_addons_about_content.php:55
+msgid "About Content"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:64
+msgid "About Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:47
+msgid "About Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:28
+#: include/elementor/ftagementor_addons_actor_work.php:78
+msgid "Actor Work"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:87
+msgid "Add Brand Link"
+msgstr ""
+
+#: include/ftagementor_custom_taxonomy_field.php:69
+msgid "Add Icon"
+msgstr ""
+
+#: include/ftagementor_custom_taxonomy_field.php:31
+msgid "Add Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_image_carousel.php:77
+msgid "Add Image Link"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:21
+#: include/ftagementor-custom-post.php:69
+#: include/ftagementor-custom-post.php:129
+#: include/ftagementor-custom-post.php:185
+#: include/ftagementor-custom-post.php:240
+msgid "Add New"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:20
+#: include/ftagementor-custom-post.php:68
+#: include/ftagementor-custom-post.php:128
+#: include/ftagementor-custom-post.php:184
+#: include/ftagementor-custom-post.php:239
+#: include/ftagementor-custom-texanomy.php:19
+#: include/ftagementor-custom-texanomy.php:53
+#: include/ftagementor-custom-texanomy.php:87
+msgid "Add New Item"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:24
+#: include/ftagementor-custom-texanomy.php:58
+#: include/ftagementor-custom-texanomy.php:92
+msgid "Add or remove items"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:86
+msgid "Add Your Name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:78
+msgid "Address"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:410
+msgid "Address Background"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:398
+msgid "Address Box Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:513
+msgid "Address Style"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"After install the ftagementor WordPress Theme, you must need to install this "
+"\"ftagementor Core Plugin\" first to get all functions of ftagementor WP "
+"Theme."
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:179
+#: include/elementor/ftagementor_addons_counter.php:240
+#: include/elementor/ftagementor_addons_gallery.php:461
+#: include/elementor/ftagementor_addons_section_title.php:164
+#: include/elementor/ftagementor_portfolio_addons.php:388
+msgid "Alignment"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:84
+#: include/elementor/ftagementor_portfolio_addons.php:73
+msgid "All Button Text"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:19
+#: include/ftagementor-custom-post.php:67
+#: include/ftagementor-custom-post.php:127
+#: include/ftagementor-custom-post.php:183
+#: include/ftagementor-custom-post.php:238
+#: include/ftagementor-custom-texanomy.php:15
+#: include/ftagementor-custom-texanomy.php:49
+#: include/ftagementor-custom-texanomy.php:83
+msgid "All Items"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:75
+#: include/elementor/ftagementor_portfolio_addons.php:64
+msgid "All Menu Show/Hide"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:298
+msgid "All Team"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:133
+#: include/elementor/ftagementor_addons_brand.php:140
+#: include/elementor/ftagementor_addons_gallery.php:286
+#: include/elementor/ftagementor_addons_image_carousel.php:121
+#: include/elementor/ftagementor_addons_services.php:94
+#: include/elementor/ftagementor_addons_team.php:96
+#: include/elementor/ftagementor_addons_testimonial.php:175
+#: include/elementor/ftagementor_addons_trailer.php:189
+#: include/elementor/ftagementor_latest_blog.php:202
+msgid "Arrow"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:844
+#: include/elementor/ftagementor_addons_image_carousel.php:203
+#: include/elementor/ftagementor_addons_trailer.php:419
+#: include/elementor/ftagementor_latest_blog.php:774
+msgid "Arrow Button"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:527
+msgid "Arrow Button Hover "
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:154
+#: include/elementor/ftagementor_latest_blog.php:218
+msgid "Arrow Middle"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:199
+msgid "Arrow Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:150
+#: include/elementor/ftagementor_latest_blog.php:214
+msgid "Arrow Style Middle/Top"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:155
+#: include/elementor/ftagementor_latest_blog.php:219
+msgid "Arrow Top"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:279
+msgid "Arrow/Dots Button"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:176
+#: include/elementor/ftagementor_addons_team.php:66
+#: include/elementor/ftagementor_portfolio_addons.php:153
+msgid "Ascending"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:103
+msgid "Author"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:105
+#: include/elementor/ftagementor_addons_brand.php:108
+#: include/elementor/ftagementor_addons_gallery.php:259
+#: include/elementor/ftagementor_addons_image_carousel.php:98
+#: include/elementor/ftagementor_addons_services.php:65
+#: include/elementor/ftagementor_addons_team.php:74
+#: include/elementor/ftagementor_addons_testimonial.php:136
+#: include/elementor/ftagementor_addons_trailer.php:164
+#: include/elementor/ftagementor_latest_blog.php:175
+msgid "Auto play"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:117
+#: include/elementor/ftagementor_addons_brand.php:117
+#: include/elementor/ftagementor_addons_gallery.php:271
+#: include/elementor/ftagementor_addons_image_carousel.php:107
+#: include/elementor/ftagementor_addons_services.php:78
+#: include/elementor/ftagementor_addons_team.php:84
+#: include/elementor/ftagementor_addons_testimonial.php:159
+#: include/elementor/ftagementor_addons_trailer.php:174
+#: include/elementor/ftagementor_latest_blog.php:187
+msgid "Auto play speed"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:137
+msgid "Background"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:613
+msgid "Background Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:67
+msgid "Background Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_banner.php:83
+msgid "Banner content"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_banner.php:48
+msgid "Banner image"
+msgstr ""
+
+#: include/widgets/single-banner.php:221
+msgid "Banner Link:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_banner.php:28
+msgid "Banner Settings"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_banner.php:35
+msgid "Banner Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_banner.php:109
+msgid "Banner sub title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_banner.php:96
+msgid "Banner Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:301
+#: include/elementor/ftagementor_addons_brand.php:409
+#: include/elementor/ftagementor_addons_gallery.php:866
+#: include/elementor/ftagementor_addons_gallery.php:1001
+#: include/elementor/ftagementor_addons_image_carousel.php:225
+#: include/elementor/ftagementor_addons_image_carousel.php:319
+#: include/elementor/ftagementor_addons_trailer.php:456
+#: include/elementor/ftagementor_addons_trailer.php:549
+#: include/elementor/ftagementor_latest_blog.php:796
+#: include/elementor/ftagementor_latest_blog.php:903
+msgid "BG COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:606
+msgid "Blog Item Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:317
+#: include/elementor/ftagementor_addons_brand.php:424
+#: include/elementor/ftagementor_addons_gallery.php:882
+#: include/elementor/ftagementor_addons_gallery.php:1016
+#: include/elementor/ftagementor_addons_image_carousel.php:241
+#: include/elementor/ftagementor_addons_image_carousel.php:334
+#: include/elementor/ftagementor_addons_pricing.php:278
+#: include/elementor/ftagementor_addons_pricing.php:346
+#: include/elementor/ftagementor_addons_pricing.php:502
+#: include/elementor/ftagementor_addons_trailer.php:472
+#: include/elementor/ftagementor_addons_trailer.php:564
+#: include/elementor/ftagementor_latest_blog.php:812
+#: include/elementor/ftagementor_latest_blog.php:918
+msgid "Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:272
+msgid "Border & Icon Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:623
+msgid "Border Hover"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:324
+#: include/elementor/ftagementor_addons_brand.php:431
+#: include/elementor/ftagementor_addons_contact_us.php:471
+#: include/elementor/ftagementor_addons_contact_us.php:611
+#: include/elementor/ftagementor_addons_gallery.php:425
+#: include/elementor/ftagementor_addons_gallery.php:533
+#: include/elementor/ftagementor_addons_gallery.php:646
+#: include/elementor/ftagementor_addons_gallery.php:889
+#: include/elementor/ftagementor_addons_gallery.php:1023
+#: include/elementor/ftagementor_addons_image_carousel.php:248
+#: include/elementor/ftagementor_addons_image_carousel.php:341
+#: include/elementor/ftagementor_addons_team.php:445
+#: include/elementor/ftagementor_addons_testimonial.php:532
+#: include/elementor/ftagementor_addons_trailer.php:479
+#: include/elementor/ftagementor_addons_trailer.php:571
+#: include/elementor/ftagementor_latest_blog.php:819
+#: include/elementor/ftagementor_latest_blog.php:925
+#: include/elementor/ftagementor_portfolio_addons.php:352
+#: include/elementor/ftagementor_portfolio_addons.php:460
+#: include/elementor/ftagementor_portfolio_addons.php:574
+msgid "Border Radius"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:265
+msgid "Box BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:586
+msgid "Box Bg COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:513
+msgid "Box Bg Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:759
+msgid "Box Bg Hover COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:741
+msgid "Box Bg Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:284
+#: include/elementor/ftagementor_addons_actor_work.php:382
+#: include/elementor/ftagementor_addons_gallery.php:418
+#: include/elementor/ftagementor_latest_blog.php:687
+#: include/elementor/ftagementor_portfolio_addons.php:345
+msgid "Box Border"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:746
+msgid "Box Border Hover"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:389
+#: include/elementor/ftagementor_addons_services.php:537
+#: include/elementor/ftagementor_latest_blog.php:675
+msgid "Box Border Radius"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:362
+#: include/elementor/ftagementor_addons_services.php:548
+#: include/elementor/ftagementor_addons_trailer_poster.php:165
+msgid "Box Shadow"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:355
+#: include/elementor/ftagementor_addons_services.php:565
+#: include/elementor/ftagementor_addons_services.php:572
+msgid "Box Shadow Hover"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:323
+#: include/elementor/ftagementor_addons_services.php:469
+#: include/elementor/ftagementor_addons_team.php:544
+#: include/elementor/ftagementor_latest_blog.php:590
+msgid "Box Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:28
+#: include/elementor/ftagementor_addons_brand.php:81
+msgid "Brand"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:249
+msgid "Brand Box Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:38
+msgid "Brand Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:58
+msgid "Brand Name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:557
+#: include/elementor/ftagementor_portfolio_addons.php:484
+msgid "Buttio Margin"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:330
+#: include/elementor/ftagementor_addons_pricing.php:486
+msgid "Button Background"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:340
+msgid "Button background color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:356
+msgid "Button background Hover color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:510
+msgid "Button BG COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:224
+#: include/elementor/ftagementor_addons_actor_work.php:442
+#: include/elementor/ftagementor_addons_services.php:625
+#: include/elementor/ftagementor_addons_team.php:652
+#: include/elementor/ftagementor_addons_testimonial.php:508
+#: include/elementor/ftagementor_portfolio_addons.php:437
+msgid "Button BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:263
+#: include/elementor/ftagementor_addons_actor_work.php:458
+#: include/elementor/ftagementor_addons_services.php:641
+#: include/elementor/ftagementor_addons_team.php:668
+#: include/elementor/ftagementor_addons_testimonial.php:606
+msgid "Button BG Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:241
+#: include/elementor/ftagementor_addons_actor_work.php:475
+#: include/elementor/ftagementor_addons_contact_us.php:382
+#: include/elementor/ftagementor_addons_gallery.php:526
+#: include/elementor/ftagementor_addons_gallery.php:744
+#: include/elementor/ftagementor_addons_services.php:658
+#: include/elementor/ftagementor_addons_team.php:685
+#: include/elementor/ftagementor_addons_testimonial.php:525
+#: include/elementor/ftagementor_addons_trailer.php:411
+#: include/elementor/ftagementor_portfolio_addons.php:453
+#: include/elementor/ftagementor_portfolio_addons.php:726
+msgid "Button Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:309
+msgid "Button Border Line"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:495
+msgid "Button COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:209
+#: include/elementor/ftagementor_addons_actor_work.php:410
+#: include/elementor/ftagementor_addons_pricing.php:315
+#: include/elementor/ftagementor_addons_pricing.php:471
+#: include/elementor/ftagementor_addons_services.php:593
+#: include/elementor/ftagementor_addons_team.php:620
+#: include/elementor/ftagementor_addons_testimonial.php:492
+#: include/elementor/ftagementor_portfolio_addons.php:422
+msgid "Button Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:308
+msgid "Button color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:248
+msgid "Button Hover"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:728
+msgid "Button Hover BG COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:710
+msgid "Button Hover BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:572
+msgid "Button Hover BG color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:713
+msgid "Button Hover COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:426
+#: include/elementor/ftagementor_addons_services.php:609
+#: include/elementor/ftagementor_addons_team.php:636
+#: include/elementor/ftagementor_addons_testimonial.php:588
+#: include/elementor/ftagementor_portfolio_addons.php:695
+msgid "Button Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:324
+#: include/elementor/ftagementor_latest_blog.php:557
+msgid "Button Hover color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:951
+msgid "Button Next Position"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:545
+#: include/elementor/ftagementor_portfolio_addons.php:472
+msgid "Button Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:965
+msgid "Button Prev Position"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:202
+msgid "Button Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:85
+msgid "Button Text"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:372
+#: include/elementor/ftagementor_addons_gallery.php:937
+#: include/elementor/ftagementor_addons_trailer.php:427
+#: include/elementor/ftagementor_latest_blog.php:867
+msgid "Button Top Position"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:1010
+msgid "By "
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:48
+#: include/elementor/ftagementor_latest_blog.php:156
+msgid "Carousel"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:403
+#: include/elementor/ftagementor_addons_gallery.php:828
+#: include/elementor/ftagementor_addons_services.php:586
+#: include/elementor/ftagementor_addons_team.php:613
+#: include/elementor/ftagementor_addons_testimonial.php:474
+#: include/elementor/ftagementor_latest_blog.php:758
+msgid "Carousel Button"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:99
+#: include/elementor/ftagementor_addons_testimonial.php:118
+msgid "Carousel Option"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:14
+#: include/ftagementor-custom-texanomy.php:48
+#: include/ftagementor-custom-texanomy.php:82
+msgid "Categories"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:655
+msgid "Category Color"
+msgstr ""
+
+#: include/ftagementor_custom_taxonomy_field.php:27
+#: include/ftagementor_custom_taxonomy_field.php:58
+msgid "Category Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:338
+#: include/elementor/ftagementor_addons_counter.php:187
+#: include/elementor/ftagementor_addons_counter.php:248
+#: include/elementor/ftagementor_addons_gallery.php:469
+#: include/elementor/ftagementor_addons_section_title.php:172
+#: include/elementor/ftagementor_latest_blog.php:636
+#: include/elementor/ftagementor_portfolio_addons.php:396
+msgid "Center"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:107
+msgid "CEO - Ftage"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:114
+msgid "CEO Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:96
+msgid "CEO Name"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:25
+#: include/ftagementor-custom-texanomy.php:59
+#: include/ftagementor-custom-texanomy.php:93
+msgid "Choose from the most used"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:102
+msgid "Christopher Fox"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:66
+msgid "Client Name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:354
+msgid "Client Name Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:438
+msgid "Client Say"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:86
+#: include/elementor/ftagementor_addons_testimonial.php:89
+msgid "Client say"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:286
+#: include/elementor/ftagementor_addons_brand.php:394
+#: include/elementor/ftagementor_addons_gallery.php:851
+#: include/elementor/ftagementor_addons_gallery.php:986
+#: include/elementor/ftagementor_addons_image_carousel.php:210
+#: include/elementor/ftagementor_addons_image_carousel.php:304
+#: include/elementor/ftagementor_addons_trailer.php:441
+#: include/elementor/ftagementor_addons_trailer.php:534
+#: include/elementor/ftagementor_latest_blog.php:781
+#: include/elementor/ftagementor_latest_blog.php:888
+msgid "COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:227
+#: include/elementor/ftagementor_addons_actor_work.php:260
+#: include/elementor/ftagementor_addons_actor_work.php:299
+#: include/elementor/ftagementor_addons_section_title.php:339
+#: include/elementor/ftagementor_addons_testimonial.php:296
+#: include/elementor/ftagementor_addons_testimonial.php:362
+#: include/elementor/ftagementor_addons_testimonial.php:413
+#: include/elementor/ftagementor_addons_testimonial.php:447
+#: include/elementor/ftagementor_contact_info.php:103
+#: include/elementor/ftagementor_contact_info.php:154
+#: include/elementor/ftagementor_contact_info.php:186
+msgid "Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:311
+msgid "Color Text Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:193
+#: include/elementor/ftagementor_latest_blog.php:303
+msgid "Columns"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:76
+msgid "Contact Address"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:34
+msgid "Contact Form"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:214
+msgid "Contact Form Area Overlay Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:203
+msgid "Contact Form Area Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:58
+msgid "Contact Form BG Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:272
+msgid "Contact Form Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:28
+msgid "Contact Form Content"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:188
+#: include/elementor/ftagementor_addons_contact_us.php:196
+msgid "Contact Form Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:41
+msgid "Contact Form Title"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:28
+#: include/elementor/ftagementor_contact_info.php:67
+msgid "Contact Info"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:72
+msgid "Contact Info Title"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:179
+msgid "Contact Information"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:73
+msgid "Contact Information."
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:69
+msgid "Contact Location "
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:35
+msgid "Contact Section Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:49
+msgid "Contact Shorcode"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:128
+msgid "Contact Wrapper background"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:56
+msgid "Contat Information"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:38
+msgid "Content"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:330
+#: include/elementor/ftagementor_latest_blog.php:628
+msgid "Content Alignment"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:165
+#: include/elementor/ftagementor_addons_about_content.php:179
+msgid "Content Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:335
+#: include/elementor/ftagementor_addons_team.php:374
+#: include/elementor/ftagementor_latest_blog.php:419
+msgid "Content color"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:694
+msgid "Content Description Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:350
+msgid "Content Hover color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:231
+#: include/elementor/ftagementor_addons_team.php:222
+#: include/elementor/ftagementor_latest_blog.php:100
+msgid "Content Length"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:28
+msgid "Content Settings"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:212
+#: include/elementor/ftagementor_addons_team.php:178
+msgid "Content Show Option"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:91
+msgid "Content Show/Hide"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:45
+msgid "Content Source Option"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:375
+#: include/elementor/ftagementor_addons_services.php:247
+#: include/elementor/ftagementor_addons_services.php:327
+#: include/elementor/ftagementor_addons_team.php:264
+#: include/elementor/ftagementor_latest_blog.php:329
+#: include/elementor/ftagementor_latest_blog.php:412
+msgid "Content Style"
+msgstr ""
+
+#: include/widgets/author-info.php:363
+#: include/widgets/company-info-widget.php:255
+#: include/widgets/video-popup.php:261
+msgid "Content:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:138
+msgid "Cost For Daily Expenses"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:68
+msgid "Counter + % text"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:233
+msgid "Counter Box"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:29
+msgid "Counter Content"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:59
+#: include/elementor/ftagementor_addons_counter.php:62
+msgid "Counter Number"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:48
+#: include/elementor/ftagementor_addons_counter.php:82
+msgid "Counter Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:65
+msgid "Currency Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:216
+msgid "Date BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:201
+msgid "Date Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:239
+#: include/elementor/ftagementor_addons_trailer_poster.php:267
+msgid "Date Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:250
+msgid "Date Shadow"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:194
+msgid "Date Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:177
+#: include/elementor/ftagementor_addons_team.php:67
+#: include/elementor/ftagementor_portfolio_addons.php:154
+msgid "Descending"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:57
+#: include/elementor/ftagementor_addons_actor_work.php:291
+msgid "Description"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:701
+msgid "Description Box Margin"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:712
+msgid "Description Box Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:60
+msgid "Description Here"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:307
+msgid "Description."
+msgstr ""
+
+#: include/widgets/newsletter.php:151
+msgid "Description:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:105
+#: include/elementor/ftagementor_addons_testimonial.php:75
+#: include/elementor/ftagementor_addons_testimonial.php:405
+msgid "Designation"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:195
+msgid "Designation Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:338
+msgid "Designation color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:362
+msgid "Designation Margin"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:97
+msgid "Details"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:520
+msgid "Details Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:100
+msgid "Detials"
+msgstr ""
+
+#: include/widgets/recent-post.php:277
+msgid "Display post date?"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:145
+#: include/elementor/ftagementor_addons_brand.php:131
+#: include/elementor/ftagementor_addons_testimonial.php:216
+msgid "Dots"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:492
+msgid "Dots Active Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:483
+msgid "Dots Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:87
+msgid "Duration"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:285
+#: include/elementor/ftagementor_addons_pricing.php:441
+msgid "Duration Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:347
+msgid "Duration Time color"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:23
+#: include/ftagementor-custom-post.php:71
+#: include/ftagementor-custom-post.php:131
+#: include/ftagementor-custom-post.php:187
+#: include/ftagementor-custom-post.php:242
+#: include/ftagementor-custom-texanomy.php:20
+#: include/ftagementor-custom-texanomy.php:54
+#: include/ftagementor-custom-texanomy.php:88
+msgid "Edit Item"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:296
+msgid "Edit Team"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:87
+#: include/elementor/ftagementor_portfolio_addons.php:76
+msgid "Enter All Button Text"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:88
+#: include/elementor/ftagementor_addons_pricing.php:99
+#: include/elementor/ftagementor_latest_blog.php:126
+msgid "Enter button text"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:69
+msgid "Enter client name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:90
+msgid "Enter client say"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:50
+#: include/elementor/ftagementor_contact_info.php:60
+msgid "Enter Contact Info title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:71
+msgid "Enter Counter Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:51
+msgid "Enter Counter Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:79
+msgid "Enter Designation"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:126
+msgid "Enter feature name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:59
+msgid "Enter Label Name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:90
+msgid "Enter Package Duration"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:50
+msgid "Enter Package Name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:81
+msgid "Enter Package Price"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:38
+msgid "Enter section Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:56
+msgid "Enter section title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:61
+msgid "Enter Short Description Here"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:66
+msgid "Enter sub title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:38
+msgid "Enter Title Name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:51
+msgid "Enter Year"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:123
+msgid "fa fa-star"
+msgstr ""
+
+#: include/widgets/author-info.php:383
+#: include/widgets/company-info-widget.php:271
+#: include/widgets/social-subcribe-follow.php:269
+msgid "Facebook Link:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:300
+#: include/elementor/ftagementor_addons_pricing.php:456
+msgid "feature Color"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:29
+#: include/ftagementor-custom-post.php:77
+#: include/ftagementor-custom-post.php:137
+msgid "Featured Image"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:62
+msgid "Featured Image Show/Hide"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:35
+msgid "Feedback Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:394
+#: include/elementor/ftagementor_portfolio_addons.php:321
+msgid "Filter Box  Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:402
+#: include/elementor/ftagementor_portfolio_addons.php:329
+msgid "Filter Box BG COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:706
+#: include/elementor/ftagementor_portfolio_addons.php:688
+msgid "Filter Button Hover/Acitive Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:488
+#: include/elementor/ftagementor_portfolio_addons.php:415
+msgid "Filter Button Style"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:37
+#: include/ftagementor-custom-post.php:85
+#: include/ftagementor-custom-post.php:145
+#: include/ftagementor-custom-post.php:201
+#: include/ftagementor-custom-post.php:256
+msgid "Filter items list"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:56
+#: include/elementor/ftagementor_portfolio_addons.php:45
+msgid "Filter Menu Show/Hide"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:37
+#: include/elementor/ftagementor_portfolio_addons.php:38
+msgid "Filtter Options"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:133
+msgid "Follow Us"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:544
+msgid "Follow Us Style"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:63
+#: include/ftagementor-custom-post.php:64
+#: include/ftagementor-custom-post.php:88
+msgid "Footer"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:13
+msgid "Ftage : About Content"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:13
+msgid "Ftage : About Video"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_banner.php:13
+msgid "Ftage : Banner"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:13
+msgid "Ftage : Contact Form"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:13
+msgid "Ftage : Latest Blog"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:15
+msgid "Ftage : Portfolio"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:13
+msgid "Ftage : Services Post"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:13
+msgid "Ftage : Team Post"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:13
+msgid "Ftage : Trailer"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:13
+msgid "Ftage : Trailer Poster"
+msgstr ""
+
+#: include/elementor/ftagementor_video_popup_addons.php:13
+msgid "Ftage : Video Popup"
+msgstr ""
+
+#: include/widgets/recent-post.php:27
+msgid "Ftage blog recent post here"
+msgstr ""
+
+#: include/widgets/newsletter.php:21
+msgid "Ftage contact for address email and phone no."
+msgstr ""
+
+#. Name of the plugin
+msgid "Ftage Core"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:14
+msgid "Ftage Counter Box"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:13
+msgid "Ftage Pricing"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:13
+msgid "Ftage: Actor Work"
+msgstr ""
+
+#: include/widgets/author-info.php:35
+msgid "Ftage: Author Informations"
+msgstr ""
+
+#: include/widgets/single-banner.php:37
+msgid "Ftage: Banner"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:13
+msgid "Ftage: Brand"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:13
+msgid "Ftage: Contact Info"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:15
+msgid "Ftage: Gallery"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_image_carousel.php:13
+msgid "Ftage: Image Carousel"
+msgstr ""
+
+#: include/widgets/newsletter.php:25
+msgid "Ftage: Newsletter"
+msgstr ""
+
+#: include/widgets/recent-post.php:35
+msgid "Ftage: Recent Post"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:13
+msgid "Ftage: Section Title"
+msgstr ""
+
+#: include/widgets/company-info-widget.php:23
+msgid "Ftage: Short Description"
+msgstr ""
+
+#: include/widgets/social-subcribe-follow.php:23
+msgid "Ftage: Subscribe Social"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:13
+msgid "Ftage: Testimonial"
+msgstr ""
+
+#: include/widgets/video-popup.php:37
+msgid "Ftage: Video PopUp"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:35
+msgid "Funfact Style"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:179
+#: include/ftagementor-custom-post.php:180
+#: include/ftagementor-custom-post.php:204
+#: include/elementor/ftagementor_addons_gallery.php:30
+msgid "Gallery"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:193
+msgid "Gallery Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:43
+msgid "Get In Touch"
+msgstr ""
+
+#: include/widgets/author-info.php:391
+#: include/widgets/company-info-widget.php:279
+#: include/widgets/social-subcribe-follow.php:277
+msgid "Google Plus Link:"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:157
+msgid "Grid"
+msgstr ""
+
+#. Author of the plugin
+msgid "HasTech"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:15
+#: include/ftagementor-custom-post.php:16
+#: include/ftagementor-custom-post.php:40
+msgid "Header"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:169
+msgid "Header Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:350
+#: include/elementor/ftagementor_addons_gallery.php:915
+#: include/elementor/ftagementor_addons_image_carousel.php:274
+#: include/elementor/ftagementor_addons_testimonial.php:558
+#: include/elementor/ftagementor_addons_trailer.php:505
+#: include/elementor/ftagementor_latest_blog.php:845
+msgid "Height"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:388
+#: include/elementor/ftagementor_addons_gallery.php:700
+#: include/elementor/ftagementor_addons_gallery.php:980
+#: include/elementor/ftagementor_addons_image_carousel.php:298
+#: include/elementor/ftagementor_addons_pricing.php:373
+#: include/elementor/ftagementor_addons_testimonial.php:581
+#: include/elementor/ftagementor_latest_blog.php:506
+#: include/elementor/ftagementor_latest_blog.php:724
+#: include/elementor/ftagementor_latest_blog.php:882
+#: include/elementor/ftagementor_portfolio_addons.php:682
+msgid "Hover"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "http://hastech.company"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://devitems.com"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:97
+#: include/elementor/ftagementor_addons_brand.php:69
+#: include/elementor/ftagementor_addons_image_carousel.php:60
+#: include/elementor/ftagementor_addons_pricing.php:108
+msgid "https://example.com"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:89
+#: include/elementor/ftagementor_addons_trailer.php:102
+#: include/elementor/ftagementor_video_popup_addons.php:89
+msgid "https://www.youtube.com/watch?v=TLnmb07WQ-s"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_banner.php:70
+#: include/elementor/ftagementor_addons_contact_us.php:154
+#: include/elementor/ftagementor_addons_trailer_poster.php:56
+msgid "https://your-link.com"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:39
+#: include/elementor/ftagementor_addons_gallery.php:217
+#: include/elementor/ftagementor_addons_gallery.php:243
+#: include/elementor/ftagementor_addons_section_title.php:88
+#: include/elementor/ftagementor_addons_section_title.php:114
+#: include/elementor/ftagementor_addons_trailer.php:51
+#: include/elementor/ftagementor_addons_trailer_poster.php:101
+#: include/elementor/ftagementor_portfolio_addons.php:194
+#: include/elementor/ftagementor_portfolio_addons.php:220
+#: include/elementor/ftagementor_portfolio_addons.php:240
+#: include/elementor/ftagementor_portfolio_addons.php:265
+#: include/elementor/ftagementor_video_popup_addons.php:39
+msgid "Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:422
+msgid "Icon BG COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:448
+msgid "Icon BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:464
+#: include/elementor/ftagementor_addons_contact_us.php:604
+#: include/elementor/ftagementor_addons_gallery.php:639
+#: include/elementor/ftagementor_addons_gallery.php:812
+#: include/elementor/ftagementor_addons_services.php:437
+#: include/elementor/ftagementor_addons_team.php:438
+#: include/elementor/ftagementor_addons_team.php:534
+#: include/elementor/ftagementor_portfolio_addons.php:567
+#: include/elementor/ftagementor_portfolio_addons.php:794
+msgid "Icon Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:433
+#: include/elementor/ftagementor_addons_contact_us.php:588
+#: include/elementor/ftagementor_addons_section_title.php:287
+#: include/elementor/ftagementor_addons_team.php:407
+msgid "Icon Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:383
+#: include/elementor/ftagementor_addons_trailer.php:379
+msgid "Icon color"
+msgstr ""
+
+#: include/elementor/ftagementor_video_popup_addons.php:191
+msgid "Icon Font Size"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:498
+#: include/elementor/ftagementor_addons_contact_us.php:638
+#: include/elementor/ftagementor_addons_gallery.php:673
+#: include/elementor/ftagementor_addons_team.php:472
+#: include/elementor/ftagementor_portfolio_addons.php:600
+#: include/elementor/ftagementor_video_popup_addons.php:219
+msgid "Icon Height"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:518
+msgid "Icon Hover BG COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:503
+msgid "Icon Hover COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:398
+#: include/elementor/ftagementor_addons_trailer.php:395
+msgid "Icon Hover color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:413
+msgid "Icon Hover Link color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:229
+#: include/elementor/ftagementor_addons_section_title.php:100
+#: include/elementor/ftagementor_portfolio_addons.php:206
+#: include/elementor/ftagementor_portfolio_addons.php:251
+msgid "Icon image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:444
+msgid "Icon margin"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:165
+#: include/elementor/ftagementor_addons_gallery.php:298
+#: include/elementor/ftagementor_addons_image_carousel.php:130
+#: include/elementor/ftagementor_addons_services.php:107
+#: include/elementor/ftagementor_addons_team.php:105
+#: include/elementor/ftagementor_addons_testimonial.php:187
+#: include/elementor/ftagementor_addons_trailer.php:212
+#: include/elementor/ftagementor_latest_blog.php:230
+msgid "Icon Next"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:195
+#: include/elementor/ftagementor_addons_section_title.php:73
+#: include/elementor/ftagementor_portfolio_addons.php:172
+msgid "Icon Options"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:455
+msgid "Icon Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:180
+#: include/elementor/ftagementor_addons_gallery.php:314
+#: include/elementor/ftagementor_addons_image_carousel.php:141
+#: include/elementor/ftagementor_addons_services.php:122
+#: include/elementor/ftagementor_addons_team.php:119
+#: include/elementor/ftagementor_addons_testimonial.php:201
+#: include/elementor/ftagementor_addons_trailer.php:227
+#: include/elementor/ftagementor_latest_blog.php:246
+msgid "Icon Prev"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:203
+#: include/elementor/ftagementor_portfolio_addons.php:180
+msgid "Icon Show/Hide"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:426
+#: include/elementor/ftagementor_addons_services.php:376
+msgid "Icon Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:484
+#: include/elementor/ftagementor_addons_contact_us.php:624
+#: include/elementor/ftagementor_addons_gallery.php:659
+#: include/elementor/ftagementor_addons_team.php:458
+#: include/elementor/ftagementor_portfolio_addons.php:586
+#: include/elementor/ftagementor_video_popup_addons.php:205
+msgid "Icon Width"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:218
+#: include/elementor/ftagementor_addons_image_carousel.php:28
+#: include/elementor/ftagementor_addons_image_carousel.php:38
+#: include/elementor/ftagementor_addons_image_carousel.php:72
+#: include/elementor/ftagementor_addons_section_title.php:89
+#: include/elementor/ftagementor_portfolio_addons.php:195
+#: include/elementor/ftagementor_portfolio_addons.php:241
+msgid "Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:40
+#: include/elementor/ftagementor_addons_trailer.php:52
+#: include/elementor/ftagementor_video_popup_addons.php:40
+msgid "image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_image_carousel.php:173
+msgid "Image Box Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:183
+msgid "Image Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:190
+msgid "Image popup Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:185
+msgid "Image Size"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:33
+#: include/ftagementor-custom-post.php:81
+#: include/ftagementor-custom-post.php:141
+#: include/ftagementor-custom-post.php:197
+#: include/ftagementor-custom-post.php:252
+msgid "Insert into item"
+msgstr ""
+
+#: include/widgets/author-info.php:431
+msgid "Instagram Link:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:85
+msgid ""
+"It is a long establish fact that reader will be distract by the readable "
+"content of a page when looking at its layout."
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:97
+#: include/elementor/ftagementor_portfolio_addons.php:86
+msgid "Item  Options"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:17
+#: include/ftagementor-custom-post.php:65
+#: include/ftagementor-custom-post.php:125
+#: include/ftagementor-custom-post.php:181
+#: include/ftagementor-custom-post.php:236
+msgid "Item Archives"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:752
+#: include/elementor/ftagementor_portfolio_addons.php:734
+msgid "Item Box Hover Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:579
+#: include/elementor/ftagementor_portfolio_addons.php:506
+msgid "Item Box Style"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:624
+msgid "Item Contnet Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:184
+#: include/elementor/ftagementor_portfolio_addons.php:161
+msgid "Item Gutter"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:774
+#: include/elementor/ftagementor_portfolio_addons.php:756
+msgid "Item Link Hover Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:601
+#: include/elementor/ftagementor_portfolio_addons.php:529
+msgid "Item Link Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:34
+#: include/elementor/ftagementor_latest_blog.php:145
+msgid "Item Show Option"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:35
+#: include/ftagementor-custom-post.php:83
+#: include/ftagementor-custom-post.php:143
+#: include/ftagementor-custom-post.php:199
+#: include/ftagementor-custom-post.php:254
+#: include/ftagementor-custom-texanomy.php:30
+#: include/ftagementor-custom-texanomy.php:64
+#: include/ftagementor-custom-texanomy.php:98
+msgid "Items list"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:36
+#: include/ftagementor-custom-post.php:84
+#: include/ftagementor-custom-post.php:144
+#: include/ftagementor-custom-post.php:200
+#: include/ftagementor-custom-post.php:255
+#: include/ftagementor-custom-texanomy.php:31
+#: include/ftagementor-custom-texanomy.php:65
+#: include/ftagementor-custom-texanomy.php:99
+msgid "Items list navigation"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:346
+#: include/elementor/ftagementor_addons_counter.php:195
+msgid "Justified"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:28
+msgid "Latest Blog"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:334
+#: include/elementor/ftagementor_addons_counter.php:183
+#: include/elementor/ftagementor_addons_counter.php:244
+#: include/elementor/ftagementor_addons_gallery.php:465
+#: include/elementor/ftagementor_addons_section_title.php:168
+#: include/elementor/ftagementor_latest_blog.php:632
+#: include/elementor/ftagementor_portfolio_addons.php:392
+msgid "Left"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:95
+#: include/elementor/ftagementor_addons_banner.php:68
+#: include/elementor/ftagementor_addons_pricing.php:106
+#: include/elementor/ftagementor_addons_trailer_poster.php:54
+msgid "Link"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:623
+msgid "Link Icon BG COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:551
+msgid "Link Icon BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:608
+msgid "Link Icon COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:536
+msgid "Link Icon Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:796
+msgid "Link Icon Hover BG COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:778
+msgid "Link Icon Hover BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:781
+msgid "Link Icon Hover COlor"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:763
+msgid "Link Icon Hover Color"
+msgstr ""
+
+#: include/widgets/author-info.php:415
+#: include/widgets/company-info-widget.php:307
+#: include/widgets/social-subcribe-follow.php:301
+msgid "Linkedin Link:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:107
+msgid "locatoin Field"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:391
+msgid "Locatoin Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:147
+msgid "Loop"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:104
+msgid ""
+"Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+"Lorem Ipsum has been the industry standard dummy text. It is a long "
+"established fact that a reader will be distracted by the readable content of "
+"a page when looking at its layout."
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:98
+msgid "MAKX AMEX"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:168
+#: include/elementor/ftagementor_addons_about_content.php:297
+#: include/elementor/ftagementor_addons_actor_work.php:154
+#: include/elementor/ftagementor_addons_actor_work.php:359
+#: include/elementor/ftagementor_addons_brand.php:256
+#: include/elementor/ftagementor_addons_contact_us.php:260
+#: include/elementor/ftagementor_addons_contact_us.php:279
+#: include/elementor/ftagementor_addons_contact_us.php:566
+#: include/elementor/ftagementor_addons_gallery.php:449
+#: include/elementor/ftagementor_addons_image_carousel.php:180
+#: include/elementor/ftagementor_addons_section_title.php:140
+#: include/elementor/ftagementor_addons_section_title.php:249
+#: include/elementor/ftagementor_addons_section_title.php:364
+#: include/elementor/ftagementor_addons_services.php:137
+#: include/elementor/ftagementor_addons_services.php:513
+#: include/elementor/ftagementor_addons_team.php:134
+#: include/elementor/ftagementor_addons_team.php:588
+#: include/elementor/ftagementor_addons_testimonial.php:225
+#: include/elementor/ftagementor_addons_testimonial.php:335
+#: include/elementor/ftagementor_addons_testimonial.php:386
+#: include/elementor/ftagementor_addons_trailer.php:242
+#: include/elementor/ftagementor_latest_blog.php:653
+#: include/elementor/ftagementor_portfolio_addons.php:376
+msgid "Margin"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:49
+msgid "Masonry"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:389
+msgid "Meta Color"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:534
+msgid "Meta Info Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:82
+msgid "Meta Info Show/Hide"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:180
+msgid "Name Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:398
+msgid "Name Title Border"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:22
+#: include/ftagementor-custom-post.php:70
+#: include/ftagementor-custom-post.php:130
+#: include/ftagementor-custom-post.php:186
+#: include/ftagementor-custom-post.php:241
+msgid "New Item"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:18
+#: include/ftagementor-custom-texanomy.php:52
+#: include/ftagementor-custom-texanomy.php:86
+msgid "New Item Name"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:295
+msgid "New Team"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:29
+#: include/ftagementor-custom-texanomy.php:63
+#: include/ftagementor-custom-texanomy.php:97
+msgid "No items"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:302
+msgid "No Team found in Trash."
+msgstr ""
+
+#: include/ftagementor-custom-post.php:301
+msgid "No Team found."
+msgstr ""
+
+#: include/widgets/recent-post.php:255
+msgid "No. of Item of posts to show:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:242
+#: include/elementor/ftagementor_addons_gallery.php:388
+#: include/elementor/ftagementor_addons_gallery.php:838
+#: include/elementor/ftagementor_addons_image_carousel.php:166
+#: include/elementor/ftagementor_addons_pricing.php:163
+#: include/elementor/ftagementor_addons_testimonial.php:484
+#: include/elementor/ftagementor_latest_blog.php:340
+#: include/elementor/ftagementor_latest_blog.php:600
+#: include/elementor/ftagementor_latest_blog.php:768
+#: include/elementor/ftagementor_portfolio_addons.php:315
+msgid "Normal"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:28
+#: include/ftagementor-custom-texanomy.php:62
+#: include/ftagementor-custom-texanomy.php:96
+msgid "Not Found"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:27
+#: include/ftagementor-custom-post.php:75
+#: include/ftagementor-custom-post.php:135
+#: include/ftagementor-custom-post.php:191
+#: include/ftagementor-custom-post.php:246
+msgid "Not found"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:28
+#: include/ftagementor-custom-post.php:76
+#: include/ftagementor-custom-post.php:136
+#: include/ftagementor-custom-post.php:192
+#: include/ftagementor-custom-post.php:247
+msgid "Not found in Trash"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:147
+msgid "Number"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:155
+msgid "Number color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:208
+msgid "Number margin"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:155
+#: include/elementor/ftagementor_portfolio_addons.php:135
+msgid "Number Of Columns Displayed (Large Mobile)"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:137
+#: include/elementor/ftagementor_portfolio_addons.php:120
+msgid "Number Of Columns Displayed (Tab)"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:219
+msgid "Number Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:124
+msgid "on"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:246
+msgid "Open In New Tab"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:138
+msgid "Option"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:172
+#: include/elementor/ftagementor_addons_team.php:62
+#: include/elementor/ftagementor_portfolio_addons.php:149
+msgid "Order By"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:96
+msgid "Order Now Button Text"
+msgstr ""
+
+#: include/widgets/company-info-widget.php:21
+msgid "Our short description  ."
+msgstr ""
+
+#: include/widgets/social-subcribe-follow.php:21
+msgid "Our Subscribe Social  ."
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:483
+#: include/elementor/ftagementor_addons_team.php:558
+msgid "Overlay BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_video_popup_addons.php:169
+msgid "Overlay Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:498
+#: include/elementor/ftagementor_latest_blog.php:730
+msgid "Overlay Hover  BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:573
+msgid "Overlay Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:476
+#: include/elementor/ftagementor_addons_team.php:551
+msgid "Overlay Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:176
+msgid "Package  Title Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:409
+msgid "Package BG Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:56
+msgid "Package Label"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:221
+msgid "Package Label BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:78
+msgid "Package Price"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:47
+msgid "Package Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:191
+#: include/elementor/ftagementor_addons_pricing.php:394
+msgid "Package Title BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:379
+msgid "Package Title Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:206
+msgid "Package Title Label Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:286
+#: include/elementor/ftagementor_addons_actor_work.php:370
+#: include/elementor/ftagementor_addons_brand.php:267
+#: include/elementor/ftagementor_addons_gallery.php:437
+#: include/elementor/ftagementor_addons_image_carousel.php:191
+#: include/elementor/ftagementor_addons_section_title.php:152
+#: include/elementor/ftagementor_addons_section_title.php:261
+#: include/elementor/ftagementor_addons_section_title.php:376
+#: include/elementor/ftagementor_addons_services.php:524
+#: include/elementor/ftagementor_addons_team.php:599
+#: include/elementor/ftagementor_latest_blog.php:664
+#: include/elementor/ftagementor_portfolio_addons.php:364
+msgid "Padding"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:16
+#: include/ftagementor-custom-texanomy.php:50
+#: include/ftagementor-custom-texanomy.php:84
+msgid "Parent Item"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:18
+#: include/ftagementor-custom-post.php:66
+#: include/ftagementor-custom-post.php:126
+#: include/ftagementor-custom-post.php:182
+#: include/ftagementor-custom-post.php:237
+#: include/ftagementor-custom-texanomy.php:17
+#: include/ftagementor-custom-texanomy.php:51
+#: include/ftagementor-custom-texanomy.php:85
+msgid "Parent Item:"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:300
+msgid "Parent Team:"
+msgstr ""
+
+#: include/widgets/company-info-widget.php:263
+msgid "Phone Number:"
+msgstr ""
+
+#: include/widgets/author-info.php:423
+#: include/widgets/social-subcribe-follow.php:309
+msgid "Pinterest Link:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:73
+#: include/elementor/ftagementor_addons_trailer.php:371
+msgid "Play Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:61
+#: include/elementor/ftagementor_video_popup_addons.php:61
+msgid "Play icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:210
+#: include/elementor/ftagementor_video_popup_addons.php:176
+msgid "Play Icon Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:225
+#: include/elementor/ftagementor_video_popup_addons.php:234
+msgid "Play Icon Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:48
+#: include/elementor/ftagementor_addons_trailer.php:60
+#: include/elementor/ftagementor_video_popup_addons.php:48
+msgid "Play Icon image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:35
+#: include/elementor/ftagementor_addons_trailer.php:47
+#: include/elementor/ftagementor_video_popup_addons.php:35
+msgid "Play Icon type"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:26
+#: include/ftagementor-custom-texanomy.php:60
+#: include/ftagementor-custom-texanomy.php:94
+msgid "Popular Items"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:234
+#: include/ftagementor-custom-post.php:235
+#: include/ftagementor-custom-post.php:259
+#: include/elementor/ftagementor_portfolio_addons.php:31
+msgid "Portfolio"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:290
+msgid "Portfolio Category Show/Hide"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:248
+msgid "Portfolio Image"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:281
+msgid "Portfolio Title Show/Hide"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:61
+msgctxt "Post Type General Name"
+msgid "Footers"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:177
+msgctxt "Post Type General Name"
+msgid "Gallery"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:13
+msgctxt "Post Type General Name"
+msgid "Headers"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:232
+msgctxt "Post Type General Name"
+msgid "Portfolio"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:62
+msgctxt "Post Type Singular Name"
+msgid "Footer"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:178
+msgctxt "Post Type Singular Name"
+msgid "Gallery"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:14
+msgctxt "Post Type Singular Name"
+msgid "Header"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:233
+msgctxt "Post Type Singular Name"
+msgid "Portfolio"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:122
+msgctxt "Post Type Singular Name"
+msgid "Services"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:34
+msgid "Poster Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:28
+msgid "Poster Settings"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:259
+msgid "Price BG Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:244
+#: include/elementor/ftagementor_addons_pricing.php:426
+msgid "Price Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:28
+msgid "Pricing"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:123
+#: include/elementor/ftagementor_addons_pricing.php:133
+msgid "Pricing feature"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:118
+msgid "Rating"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:300
+msgid "Rating Active Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:285
+msgid "Rating Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:109
+msgid "Rating Color Show"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:315
+msgid "Rating Ratio Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:278
+msgid "Rating Style"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:475
+msgid "Read More Border"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:123
+msgid "Read More Button Text"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:451
+msgid "Read More color"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:550
+msgid "Read More Hover Style"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:482
+msgid "Read More margin"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:493
+msgid "Read More Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:114
+msgid "Read More Show/Hide"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:444
+msgid "Read More Style"
+msgstr ""
+
+#: include/widgets/recent-post.php:73
+msgid "Recent Posts"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:72
+msgid "Release On"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:69
+msgid "Release On Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:142
+msgid "Release On Title Color"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:31
+#: include/ftagementor-custom-post.php:79
+#: include/ftagementor-custom-post.php:139
+#: include/ftagementor-custom-post.php:195
+#: include/ftagementor-custom-post.php:250
+msgid "Remove featured image"
+msgstr ""
+
+#: include/ftagementor_custom_taxonomy_field.php:70
+msgid "Remove Icon"
+msgstr ""
+
+#: include/ftagementor_custom_taxonomy_field.php:32
+msgid "Remove Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:342
+#: include/elementor/ftagementor_addons_counter.php:191
+#: include/elementor/ftagementor_addons_counter.php:252
+#: include/elementor/ftagementor_addons_gallery.php:473
+#: include/elementor/ftagementor_addons_section_title.php:176
+#: include/elementor/ftagementor_latest_blog.php:640
+#: include/elementor/ftagementor_portfolio_addons.php:400
+msgid "Right"
+msgstr ""
+
+#: include/widgets/company-info-widget.php:295
+msgid "Rss Link:"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:26
+#: include/ftagementor-custom-post.php:74
+#: include/ftagementor-custom-post.php:134
+#: include/ftagementor-custom-post.php:190
+#: include/ftagementor-custom-post.php:245
+msgid "Search Item"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:27
+#: include/ftagementor-custom-texanomy.php:61
+#: include/ftagementor-custom-texanomy.php:95
+msgid "Search Items"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:299
+msgid "Search Team"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:132
+msgid "Section style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:28
+msgid "Section Title"
+msgstr ""
+
+#: include/elementor/ftagementor_contact_info.php:95
+msgid "Section title"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:52
+msgid "Select Blog Category"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:86
+#: include/elementor/ftagementor_addons_contact_us.php:141
+msgid "Select Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:213
+#: include/elementor/ftagementor_addons_section_title.php:84
+msgid "Select Icon Type"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:65
+#: include/elementor/ftagementor_addons_team.php:52
+#: include/elementor/ftagementor_portfolio_addons.php:54
+msgid "Select Item Category"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:35
+#: include/elementor/ftagementor_addons_gallery.php:44
+#: include/elementor/ftagementor_addons_testimonial.php:124
+#: include/elementor/ftagementor_latest_blog.php:152
+msgid "Select layout"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_pricing.php:34
+#: include/elementor/ftagementor_addons_services.php:52
+msgid "Select Style"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:23
+#: include/ftagementor-custom-texanomy.php:57
+#: include/ftagementor-custom-texanomy.php:91
+msgid "Separate items with commas"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:106
+msgid "Separator Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:28
+msgid "Service"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:121
+#: include/ftagementor-custom-post.php:123
+#: include/ftagementor-custom-post.php:124
+msgid "Services"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:148
+msgid "Services lag"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:30
+#: include/ftagementor-custom-post.php:78
+#: include/ftagementor-custom-post.php:138
+#: include/ftagementor-custom-post.php:194
+#: include/ftagementor-custom-post.php:249
+msgid "Set featured image"
+msgstr ""
+
+#: include/widgets/newsletter.php:159
+msgid "Shortcode:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:104
+#: include/elementor/ftagementor_portfolio_addons.php:93
+msgid "Show All Item Number"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_gallery.php:118
+#: include/elementor/ftagementor_portfolio_addons.php:104
+msgid "Show Columns"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:167
+#: include/elementor/ftagementor_addons_brand.php:194
+#: include/elementor/ftagementor_addons_gallery.php:329
+#: include/elementor/ftagementor_addons_services.php:151
+#: include/elementor/ftagementor_addons_team.php:145
+#: include/elementor/ftagementor_addons_testimonial.php:238
+#: include/elementor/ftagementor_addons_trailer.php:256
+#: include/elementor/ftagementor_latest_blog.php:261
+msgid "Show Item"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:193
+#: include/elementor/ftagementor_addons_brand.php:216
+#: include/elementor/ftagementor_addons_gallery.php:357
+#: include/elementor/ftagementor_addons_services.php:179
+#: include/elementor/ftagementor_addons_team.php:167
+#: include/elementor/ftagementor_addons_testimonial.php:264
+#: include/elementor/ftagementor_addons_trailer.php:278
+#: include/elementor/ftagementor_latest_blog.php:289
+msgid "Show Item (Large Mobile)"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:180
+#: include/elementor/ftagementor_addons_brand.php:205
+#: include/elementor/ftagementor_addons_gallery.php:343
+#: include/elementor/ftagementor_addons_services.php:165
+#: include/elementor/ftagementor_addons_team.php:156
+#: include/elementor/ftagementor_addons_testimonial.php:251
+#: include/elementor/ftagementor_addons_trailer.php:267
+#: include/elementor/ftagementor_latest_blog.php:275
+msgid "Show Item (Tablet)"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:41
+#: include/elementor/ftagementor_addons_team.php:41
+#: include/elementor/ftagementor_latest_blog.php:164
+msgid "Show Total Item"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:212
+msgid "Show/Hide Content"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:203
+msgid "Show/Hide Designation"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:194
+msgid "Show/Hide Name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:237
+msgid "Show/Hide Social Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:35
+msgid "Slect Trailer Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:136
+msgid "Slider"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:135
+msgid "Slider Content Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:101
+#: include/elementor/ftagementor_addons_image_carousel.php:91
+msgid "Slider Option"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:496
+msgid "Social Icon  Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:400
+msgid "Social Icon Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:67
+#: include/elementor/ftagementor_addons_contact_us.php:152
+#: include/elementor/ftagementor_addons_image_carousel.php:58
+msgid "Social Link"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:124
+#: include/elementor/ftagementor_addons_contact_us.php:168
+msgid "Social Share"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:131
+msgid "Social Share Title"
+msgstr ""
+
+#: include/widgets/author-info.php:373
+msgid "Social Title:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:139
+#: include/elementor/ftagementor_addons_about_content.php:114
+#: include/elementor/ftagementor_addons_actor_work.php:211
+#: include/elementor/ftagementor_addons_brand.php:232
+#: include/elementor/ftagementor_addons_image_carousel.php:156
+#: include/elementor/ftagementor_addons_pricing.php:152
+#: include/elementor/ftagementor_addons_testimonial.php:282
+#: include/elementor/ftagementor_addons_trailer.php:293
+#: include/elementor/ftagementor_contact_info.php:87
+#: include/elementor/ftagementor_portfolio_addons.php:302
+#: include/elementor/ftagementor_video_popup_addons.php:116
+msgid "Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:39
+#: include/elementor/ftagementor_addons_banner.php:39
+#: include/elementor/ftagementor_addons_counter.php:39
+#: include/elementor/ftagementor_addons_pricing.php:38
+#: include/elementor/ftagementor_addons_testimonial.php:128
+#: include/elementor/ftagementor_addons_trailer.php:39
+msgid "Style One"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:56
+msgid "Style One Carousel"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:203
+msgid "Style One Icon Middle"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:40
+#: include/elementor/ftagementor_addons_banner.php:40
+#: include/elementor/ftagementor_addons_counter.php:40
+#: include/elementor/ftagementor_addons_pricing.php:39
+#: include/elementor/ftagementor_addons_testimonial.php:129
+#: include/elementor/ftagementor_addons_trailer.php:40
+msgid "Style Two"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:57
+msgid "Style Two Grid"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:204
+msgid "Style Two Icon Top"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:63
+#: include/elementor/ftagementor_addons_section_title.php:331
+msgid "Sub Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:324
+msgid "Sub title style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_contact_us.php:300
+msgid "Submit Button"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:12
+#: include/ftagementor-custom-texanomy.php:46
+#: include/ftagementor-custom-texanomy.php:80
+msgctxt "Taxonomy General Name"
+msgid "Categories"
+msgstr ""
+
+#: include/ftagementor-custom-texanomy.php:13
+#: include/ftagementor-custom-texanomy.php:47
+#: include/ftagementor-custom-texanomy.php:81
+msgctxt "Taxonomy Singular Name"
+msgid "Category"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:28
+msgid "Team"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:303
+msgid "Team Image"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:294
+msgid "Team Member Name"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_team.php:34
+msgid "Team Show Option"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:28
+#: include/elementor/ftagementor_addons_testimonial.php:97
+msgid "Testimonial"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_testimonial.php:46
+msgid "Testimonial Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:83
+msgid "The Dark Forest"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:128
+#: include/elementor/ftagementor_addons_about_content.php:58
+msgid ""
+"There are many variations of passages of Lorem Ipsum available, but in the "
+"majority have suffered alteration in some form or randomised wordst true."
+msgstr ""
+
+#: include/widgets/author-info.php:27
+msgid "This widget show author informations"
+msgstr ""
+
+#: include/widgets/single-banner.php:29
+msgid "This widget show banner"
+msgstr ""
+
+#: include/widgets/video-popup.php:29
+msgid "This widget show video thumbnail and video"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:219
+#: include/elementor/ftagementor_addons_section_title.php:39
+#: include/elementor/ftagementor_addons_section_title.php:53
+#: include/elementor/ftagementor_addons_section_title.php:201
+#: include/elementor/ftagementor_contact_info.php:47
+#: include/elementor/ftagementor_contact_info.php:146
+msgid "Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:153
+#: include/elementor/ftagementor_addons_contact_us.php:245
+#: include/elementor/ftagementor_addons_section_title.php:280
+#: include/elementor/ftagementor_addons_team.php:330
+#: include/elementor/ftagementor_addons_testimonial.php:347
+msgid "Title Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:122
+#: include/elementor/ftagementor_addons_contact_us.php:229
+#: include/elementor/ftagementor_addons_contact_us.php:551
+#: include/elementor/ftagementor_addons_section_title.php:209
+#: include/elementor/ftagementor_addons_services.php:254
+#: include/elementor/ftagementor_addons_team.php:271
+#: include/elementor/ftagementor_latest_blog.php:347
+#: include/elementor/ftagementor_portfolio_addons.php:631
+msgid "Title Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:89
+#: include/elementor/ftagementor_addons_services.php:262
+#: include/elementor/ftagementor_addons_team.php:279
+#: include/elementor/ftagementor_addons_trailer.php:323
+#: include/elementor/ftagementor_latest_blog.php:355
+msgid "Title color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:137
+#: include/elementor/ftagementor_addons_section_title.php:224
+msgid "Title Color Text Color"
+msgstr ""
+
+#: include/elementor/ftagementor_latest_blog.php:512
+msgid "Title Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:277
+#: include/elementor/ftagementor_addons_team.php:294
+#: include/elementor/ftagementor_latest_blog.php:519
+msgid "Title Hover color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:292
+msgid "Title Hover Link color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:219
+#: include/elementor/ftagementor_latest_blog.php:71
+msgid "Title Length"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_services.php:315
+#: include/elementor/ftagementor_addons_team.php:317
+#: include/elementor/ftagementor_latest_blog.php:378
+msgid "Title Margin"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:122
+msgid "Title margin"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_counter.php:133
+msgid "Title Padding"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:35
+#: include/elementor/ftagementor_addons_testimonial.php:289
+msgid "Title Style"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:193
+msgid "Title style"
+msgstr ""
+
+#: include/elementor/ftagementor_video_popup_addons.php:272
+msgid "Title Top Space"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:40
+msgid "Title With Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:42
+msgid "Title with Border long"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:43
+msgid "Title With First Border"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:41
+msgid "Title with Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_section_title.php:44
+msgid "Title With Last Border"
+msgstr ""
+
+#: include/widgets/recent-post.php:265
+msgid "Title Word"
+msgstr ""
+
+#: include/widgets/author-info.php:355 include/widgets/newsletter.php:143
+#: include/widgets/recent-post.php:245 include/widgets/single-banner.php:195
+#: include/widgets/social-subcribe-follow.php:261
+#: include/widgets/video-popup.php:227
+msgid "Title:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:301
+msgid "Trailer Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:28
+msgid "Trailer Content"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:79
+msgid "Trailer Date"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:126
+msgid "Trailer Duration"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:90
+msgid "Trailer Image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:158
+msgid "Trailer Option"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer_poster.php:89
+msgid "Trailer Rating Ratio"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:117
+#: include/elementor/ftagementor_addons_trailer.php:120
+msgid "Trailer Title"
+msgstr ""
+
+#: include/widgets/author-info.php:399
+#: include/widgets/company-info-widget.php:287
+#: include/widgets/social-subcribe-follow.php:285
+msgid "Twitter Link:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_banner.php:86
+#: include/elementor/ftagementor_addons_banner.php:99
+#: include/elementor/ftagementor_addons_banner.php:112
+msgid "Type your content here"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:24
+#: include/ftagementor-custom-post.php:72
+#: include/ftagementor-custom-post.php:132
+#: include/ftagementor-custom-post.php:188
+#: include/ftagementor-custom-post.php:243
+#: include/ftagementor-custom-texanomy.php:21
+#: include/ftagementor-custom-texanomy.php:55
+#: include/ftagementor-custom-texanomy.php:89
+msgid "Update Item"
+msgstr ""
+
+#: include/widgets/company-info-widget.php:249
+msgid "Upload"
+msgstr ""
+
+#: include/widgets/author-info.php:337 include/widgets/single-banner.php:205
+#: include/widgets/video-popup.php:237
+msgid "Upload Image"
+msgstr ""
+
+#: include/widgets/company-info-widget.php:239
+msgid "Upload Image:"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:34
+#: include/ftagementor-custom-post.php:82
+#: include/ftagementor-custom-post.php:142
+#: include/ftagementor-custom-post.php:198
+#: include/ftagementor-custom-post.php:253
+msgid "Uploaded to this item"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:32
+#: include/ftagementor-custom-post.php:80
+#: include/ftagementor-custom-post.php:140
+#: include/ftagementor-custom-post.php:196
+#: include/ftagementor-custom-post.php:251
+msgid "Use as featured image"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:76
+#: include/elementor/ftagementor_video_popup_addons.php:76
+msgid "Video background image"
+msgstr ""
+
+#: include/elementor/ftagementor_video_popup_addons.php:103
+msgid "Video Button Default Show/Hide"
+msgstr ""
+
+#: include/elementor/ftagementor_video_popup_addons.php:124
+msgid "Video Height"
+msgstr ""
+
+#: include/widgets/video-popup.php:253
+msgid "Video Link:"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:148
+#: include/elementor/ftagementor_video_popup_addons.php:138
+msgid "Video Overlay Color"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:308
+msgid "Video Overlay color"
+msgstr ""
+
+#: include/elementor/ftagementor_video_popup_addons.php:153
+msgid "Video Overlay Hover Color"
+msgstr ""
+
+#: include/elementor/ftagementor_portfolio_addons.php:236
+msgid "Video popup Icon"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:28
+#: include/elementor/ftagementor_video_popup_addons.php:28
+msgid "Video Settings"
+msgstr ""
+
+#: include/elementor/ftagementor_video_popup_addons.php:95
+#: include/elementor/ftagementor_video_popup_addons.php:249
+msgid "Video Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_trailer.php:100
+msgid "Video URL"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about-video.php:87
+#: include/elementor/ftagementor_video_popup_addons.php:87
+msgid "Video url"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:25
+#: include/ftagementor-custom-post.php:73
+#: include/ftagementor-custom-post.php:133
+#: include/ftagementor-custom-post.php:189
+#: include/ftagementor-custom-post.php:244
+#: include/ftagementor-custom-texanomy.php:22
+#: include/ftagementor-custom-texanomy.php:56
+#: include/ftagementor-custom-texanomy.php:90
+msgid "View Item"
+msgstr ""
+
+#: include/ftagementor-custom-post.php:297
+msgid "View Team"
+msgstr ""
+
+#: include/elementor/ftagementor_video_popup_addons.php:97
+msgid "WATCH THE TRAILER"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_about_content.php:49
+msgid "WE ARE PROUD"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:337
+#: include/elementor/ftagementor_addons_gallery.php:902
+#: include/elementor/ftagementor_addons_image_carousel.php:261
+#: include/elementor/ftagementor_addons_testimonial.php:545
+#: include/elementor/ftagementor_addons_trailer.php:492
+#: include/elementor/ftagementor_latest_blog.php:832
+msgid "Width"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:38
+#: include/elementor/ftagementor_addons_actor_work.php:41
+msgid "Wrok Title"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_actor_work.php:47
+#: include/elementor/ftagementor_addons_actor_work.php:252
+msgid "Year"
+msgstr ""
+
+#: include/elementor/ftagementor_addons_brand.php:61
+msgid "Your Image Title"
+msgstr ""
+
+#: include/widgets/author-info.php:407
+#: include/widgets/social-subcribe-follow.php:293
+msgid "Youtube Link:"
+msgstr ""

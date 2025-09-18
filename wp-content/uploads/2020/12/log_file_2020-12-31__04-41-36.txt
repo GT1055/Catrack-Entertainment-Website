@@ -1,0 +1,134 @@
+
+---Downloaded files---
+The import files for: Standard Demo were successfully downloaded!
+Initial max execution time = 30
+Files info:
+Site URL = http://staging.catrack.com
+Data file = /home/tzjatce1awja/public_html/staging.catrack.com/wp-content/themes/ftagementor/inc/demo-content/default/all_content.xml
+Widget file = /home/tzjatce1awja/public_html/staging.catrack.com/wp-content/themes/ftagementor/inc/demo-content/default/widgets.wie
+Customizer file = /home/tzjatce1awja/public_html/staging.catrack.com/wp-content/themes/ftagementor/inc/demo-content/default/ftagementor-export.dat
+Redux files:
+ftagementor_opt -> /home/tzjatce1awja/public_html/staging.catrack.com/wp-content/themes/ftagementor//inc/demo-content/default/themeoption.json 
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+------
+New AJAX call!
+
+
+---Importing widgets---
+Right Sidebar : 
+
+Search - No Title - Imported
+Ftage: Recent Post - Recent Posts - Imported
+Ftage: Subscribe Social - Social Feed - Imported
+Ftage: Banner - Notice Board - Imported
+
+Left Sidebar : 
+
+Search - No Title - Widget already exists
+Ftage: Recent Post - Recent Posts - Imported
+Ftage: Subscribe Social - Social Feed - Imported
+Ftage: Banner - Notice Board - Imported
+
+Services Sidebar : 
+
+Search - No Title - Imported
+Ftage: Recent Post - Recent Posts - Imported
+Ftage: Subscribe Social - Social Feed - Imported
+Ftage: Banner - Notice Board - Imported
+
+Footer 1 : 
+
+Text - STAY WITH US - Imported
+Text - No Title - Imported
+
+Footer 2 : 
+
+Navigation Menu - IMPORTANT LINK - Imported
+
+Footer 3 : 
+
+Navigation Menu - OUR SERVICES - Imported
+
+Footer 4 : 
+
+Text - QUICK CONTACT - Imported
+
+
+
+---Importing Redux settings---
+Redux settings import for: ftagementor_opt finished successfully!
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---pt-ocdi/after_import---
+
