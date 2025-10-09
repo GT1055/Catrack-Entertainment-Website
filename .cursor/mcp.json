@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/modelcontextprotocol/servers/main/schema/mcp.json",
+  "runtimes": [
+    {
+      "type": "node",
+      "requirements": {
+        "npm": ">=9.0.0",
+        "node": ">=18.0.0"
+      }
+    }
+  ],
+  "mcpServers": {
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-playwright"
+      ],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
