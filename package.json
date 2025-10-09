@@ -1,0 +1,27 @@
+{
+  "name": "catrack-wordpress-automation",
+  "version": "1.0.0",
+  "description": "WordPress automation scripts for catrack.com SEO optimization",
+  "main": "index.js",
+  "scripts": {
+    "activate-yoast": "node wordpress-yoast-activator.js",
+    "check-seo": "node wordpress-seo-checker.js",
+    "both": "npm run activate-yoast && npm run check-seo",
+    "install-browsers": "npx playwright install"
+  },
+  "keywords": [
+    "wordpress",
+    "seo",
+    "automation",
+    "playwright",
+    "yoast"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "dotenv": "^16.3.1"
+  }
+}
