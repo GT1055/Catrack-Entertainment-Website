@@ -1,0 +1,47 @@
+# AI Social Media Manager - Dependencies
+
+# Core Framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# AI & NLP
+openai==1.3.0
+anthropic==0.7.0
+
+# Social Media APIs
+facebook-sdk==3.1.0
+instagrapi==2.0.0
+
+# Scheduling & Background Tasks
+apscheduler==3.10.4
+python-dateutil==2.8.2
+
+# Database
+sqlalchemy==2.0.23
+alembic==1.13.1
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.2
+
+# Image Processing
+pillow==10.1.0
+opencv-python==4.8.1.78
+
+# HTTP & API
+requests==2.31.0
+urllib3==2.1.0
+
+# Environment & Config
+python-dotenv==1.0.0
+
+# Utilities
+pyyaml==6.0.1
+pytz==2023.3.post1
+
+# Analytics & Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Security
+cryptography==41.0.7
